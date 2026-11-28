@@ -4,7 +4,7 @@ http://tvmate.icu:8080/live/g5AB11/525447/59056.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270" tvg-id="WSB-DT.us_locals1.us (src05)",ABC ATL (WSB)
 http://tvmate.icu:8080/live/g5AB11/525447/120849.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="KABC.us (m3u4u)",ABC LA (KABC)
-http://tvmate.icu:8080/live/g5AB11/525447/324431.ts
+http://tvmate.icu:8080/live/g5AB11/525447/120865.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="WABC.us (m3u4u)",ABC NY (WABC)
 http://tvmate.icu:8080/live/g5AB11/525447/22990.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-id="ACC.Network.us2.us (src05)",ACC NETWORK
@@ -763,19 +763,19 @@ http://tvmate.icu:8080/live/g5AB11/525447/159119.ts
 http://tvmate.icu:8080/live/g5AB11/525447/159120.ts
 #EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 4
 http://tvmate.icu:8080/live/g5AB11/525447/208830.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e33c62ffc4a12d06e8cbbdea4b97053b484b47bb7cdc8ccc8dc4323a8d4d78ad (m3u4u)",NFL 00:
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e1dac0474c1b83f976002c83f03c4bc881b2bcb0f634958ce50210ec583e00ba (m3u4u)",NFL 00: Denver Broncos vs  Pittsburgh Steelers
 http://tvmate.icu:8080/live/g5AB11/525447/208896.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.15d58d7f54c461f8810ef9ede7f9766bb9e651f1bd0c2f25218ae61f2c986afb (m3u4u)",NFL 01:
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.6bcae76f8ec5787ff61dfc5ecbee8b2bfdb24dbdb828f24537c016a5b4ae17e3 (m3u4u)",NFL 01:  Denver Broncos vs  Pittsburgh Steelers
 http://tvmate.icu:8080/live/g5AB11/525447/252010.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.cd98e2335a5eb40866e3cc7122e59f4a8a4a64071730e98462a29dff9261a7ad (m3u4u)",NFL 02:
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.f4110d08f791b3d8648da830b6b3896796d07a171d234a6f42ba3828a31bf349 (m3u4u)",NFL 02: Chicago Bears VS Detroit Lions
 http://tvmate.icu:8080/live/g5AB11/525447/252011.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.27bf049d9c53f960dde1f982cbb52476d06c3b276e5f3650f5bc6059949ff05e (m3u4u)",NFL 03:
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.0ce05a08d5a41a01a76c7485a55773a1f291b9e42a4d4627e228df60ec1bfafe (m3u4u)",NFL 03: Chicago Bears VS Detroit Lions
 http://tvmate.icu:8080/live/g5AB11/525447/252012.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.aecc51b6e96f88c666c161c39279f15b749191cb51831726e30738606b79088f (m3u4u)",NFL 04
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.064e81c8f9ded8592d157eeb95ca8b9afe6f246ad80aadc4064a22e0f380b4c1 (m3u4u)",NFL 04 Philadelphia Eagles VS Dallas Cowboys
 http://tvmate.icu:8080/live/g5AB11/525447/252013.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.86e50b4477778e3f70b6551b71e15d8f8a26d43921599941a57cf4f1e24e6d76 (m3u4u)",NFL 05:
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.d0e73274d31dc278241e9d9bd2e7e9254b7085fd961e9bb04a35a77ddcee3e03 (m3u4u)",NFL 05: Philadelphia Eagles VS Dallas Cowboys
 http://tvmate.icu:8080/live/g5AB11/525447/252014.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.a67f72913546d53c12a58c171629610a7c238e46ccfa3ce4347d4125c05d1bdd (m3u4u)",NFL 06:
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.b3bdf5d70dd2b4d1f9c5819d05601ac944e1b4bea6fd65e3972ed2d7d887ca25 (m3u4u)",NFL 06: Kansas City Chiefs VS Buffalo Bills
 http://tvmate.icu:8080/live/g5AB11/525447/252015.ts
 #EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.878454c8b8f0803def89d5d7a7ebeea99ee2a10bd1d1722c956b31c542da08a1 (m3u4u)",NFL 07:
 http://tvmate.icu:8080/live/g5AB11/525447/252016.ts
@@ -833,76 +833,72 @@ http://tvmate.icu:8080/live/g5AB11/525447/1847.ts
 http://tvmate.icu:8080/live/g5AB11/525447/324434.ts
 #EXTINF:-1 group-title="NCAAF" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="WNBCDT.us (m3u4u)",NBC NY (WNBC)
 http://tvmate.icu:8080/live/g5AB11/525447/46687.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 01 Iowa State @ UCF 630pm
-http://tvmate.icu:8080/live/g5AB11/525447/334518.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 02 Clemson @ Duke 730pm
-http://tvmate.icu:8080/live/g5AB11/525447/334519.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 03 Bowling Green @ Toledo 730pm
-http://tvmate.icu:8080/live/g5AB11/525447/334520.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 04 Oregon @ Michigan State 8pm
-http://tvmate.icu:8080/live/g5AB11/525447/334521.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 05 UTEP @ Air Force 8pm
-http://tvmate.icu:8080/live/g5AB11/525447/334522.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 06 New Mexico @ Wyoming 9PM
-http://tvmate.icu:8080/live/g5AB11/525447/334523.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 10 Nebraska @ Rutgers 1230PM
-http://tvmate.icu:8080/live/g5AB11/525447/334524.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 11 Alabama @ Vanderbilt 1245PM
-http://tvmate.icu:8080/live/g5AB11/525447/334525.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 12 Kansas State @ TCU 2PM
-http://tvmate.icu:8080/live/g5AB11/525447/334526.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 13 Tennessee @ Texas A&M 3PM
-http://tvmate.icu:8080/live/g5AB11/525447/334527.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 14 Missouri @ Georgia 330PM
-http://tvmate.icu:8080/live/g5AB11/525447/334528.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 15 USC @ Indiana 330PM
-http://tvmate.icu:8080/live/g5AB11/525447/334529.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 16 Boston College @ Notre Dame 330PM
-http://tvmate.icu:8080/live/g5AB11/525447/334530.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 17 Kansas @ West Virginia 330PM
-http://tvmate.icu:8080/live/g5AB11/525447/334531.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 18 Michigan @ Oregon 330PM
-http://tvmate.icu:8080/live/g5AB11/525447/334532.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 19 California @ Virginia 330PM
-http://tvmate.icu:8080/live/g5AB11/525447/334533.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 20  Middle Tennessee @ Liberty 330PM
-http://tvmate.icu:8080/live/g5AB11/525447/334534.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 24 Arizona State @ UCF 530PM
-http://tvmate.icu:8080/live/g5AB11/525447/334535.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 25 Oregon State @ Boise State 6PM
-http://tvmate.icu:8080/live/g5AB11/525447/334536.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 26 Florida @ Kentucky 615PM
-http://tvmate.icu:8080/live/g5AB11/525447/334537.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 27 Louisville @ North Carolina 7PM
-http://tvmate.icu:8080/live/g5AB11/525447/334538.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 08 Syracuse @ Boston College 12PM
+http://tvmate.icu:8080/live/g5AB11/525447/334913.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 09 North Texas @ Tulane 12PM
+http://tvmate.icu:8080/live/g5AB11/525447/334914.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 10 East Carolina @ Army 12PM
+http://tvmate.icu:8080/live/g5AB11/525447/334915.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 11 North Carolina @ Virginia 1230PM
+http://tvmate.icu:8080/live/g5AB11/525447/334916.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 12 Houston @ West Virginia 1PM
+http://tvmate.icu:8080/live/g5AB11/525447/334917.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 13 Iowa @ Illinois 230PM
+http://tvmate.icu:8080/live/g5AB11/525447/334918.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 14 LSU @ Tennessee 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334919.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 15 UCLA @ Michigan 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334920.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 16 Texas Tech @ Baylor 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334921.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 17 Arkansas @ Texas 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334922.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 18 Rutgers @ Penn State 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334923.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 19 Samford @ Auburn 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334924.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 20  N.C. State @ Florida State 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334925.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 21 Yale @ Harvard 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334926.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 22 Old Dominion @ Connecticut 330PM
+http://tvmate.icu:8080/live/g5AB11/525447/334927.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 23 Texas A&M @ Oklahoma 345PM
+http://tvmate.icu:8080/live/g5AB11/525447/334928.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 24 Washington State @ Texas State 6PM
+http://tvmate.icu:8080/live/g5AB11/525447/334929.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 25 Maryland @  USC 615PM
+http://tvmate.icu:8080/live/g5AB11/525447/334930.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 26 Virginia Tech @ Miami (FL) 7PM
+http://tvmate.icu:8080/live/g5AB11/525447/334931.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 27 Arizona @ Kansas State 7PM
+http://tvmate.icu:8080/live/g5AB11/525447/334932.ts
 #EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 28 Minnesota @ Penn State 7PM
-http://tvmate.icu:8080/live/g5AB11/525447/334539.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 29 Baylor @ BYU 7PM
-http://tvmate.icu:8080/live/g5AB11/525447/334540.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 30 San Jose State @ Air Force 7PM
-http://tvmate.icu:8080/live/g5AB11/525447/334541.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 31 Texas @ LSU 730PM
-http://tvmate.icu:8080/live/g5AB11/525447/334542.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 32 Purdue @ Iowa 730PM
-http://tvmate.icu:8080/live/g5AB11/525447/334543.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 33 UNLV @ New Mexico 730PM
-http://tvmate.icu:8080/live/g5AB11/525447/334544.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 35 South Carolina @ Arkansas 745PM
-http://tvmate.icu:8080/live/g5AB11/525447/334545.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 37 Texas Tech @ Oklahoma State 930PM
-http://tvmate.icu:8080/live/g5AB11/525447/334546.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 38 Utah State @ San Diego State 930PM
-http://tvmate.icu:8080/live/g5AB11/525447/334547.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 39 Utah @ Arizona 1030PM
-http://tvmate.icu:8080/live/g5AB11/525447/334548.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 34 Stanford @ Virginia Tech 730PM
-http://tvmate.icu:8080/live/g5AB11/525447/334549.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 40 Wyoming @ UTEP 10PM
-http://tvmate.icu:8080/live/g5AB11/525447/334550.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 41 Idaho State @ Montana 1030PM
-http://tvmate.icu:8080/live/g5AB11/525447/334551.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 42 Colorado State @ Washington State 1030PM
-http://tvmate.icu:8080/live/g5AB11/525447/334552.ts
+http://tvmate.icu:8080/live/g5AB11/525447/334933.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 29 UNLV @ San Jose State 7PM
+http://tvmate.icu:8080/live/g5AB11/525447/334934.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 30 Georgia @ South Carolina 730PM
+http://tvmate.icu:8080/live/g5AB11/525447/334935.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 31 SMU @ Notre Dame730PM
+http://tvmate.icu:8080/live/g5AB11/525447/334936.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 32 Pittsburgh @ Louisville 730PM
+http://tvmate.icu:8080/live/g5AB11/525447/334937.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 33 Kentucky @ Missouri 730PM
+http://tvmate.icu:8080/live/g5AB11/525447/334938.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 35 UTSA @ UAB 8PM
+http://tvmate.icu:8080/live/g5AB11/525447/334939.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 36 Utah @ TCU 9PM
+http://tvmate.icu:8080/live/g5AB11/525447/334940.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 37 San Diego State @ Boise State 930PM
+http://tvmate.icu:8080/live/g5AB11/525447/334941.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 38 Oklahoma State @ Arizona State 1015PM
+http://tvmate.icu:8080/live/g5AB11/525447/334942.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 39 Hawaii @ Nevada 1030pm
+http://tvmate.icu:8080/live/g5AB11/525447/334943.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 34 Stanford @ California 730PM
+http://tvmate.icu:8080/live/g5AB11/525447/334944.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 40 Utah State @ Oregon State 1030pm
+http://tvmate.icu:8080/live/g5AB11/525447/334945.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270" tvg-id="WBAY-DT.us_locals1.us (src05)",ABC (WBAY)
 http://tvmate.icu:8080/live/g5AB11/525447/135811.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270" tvg-id="WEWS-DT.us_locals1.us (src05)",ABC (WEWS)
