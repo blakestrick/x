@@ -763,29 +763,29 @@ http://tvmate.icu:8080/live/g5AB11/525447/159119.ts
 http://tvmate.icu:8080/live/g5AB11/525447/159120.ts
 #EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 4
 http://tvmate.icu:8080/live/g5AB11/525447/208830.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.b7942fa253b70bc694eab9766e5ac7c54f59253048ff413996bfc4a0a9e164af (m3u4u)",NFL 00: Cincinnati Bengals  vs  Cleveland Browns
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.caefcc1847433b2f4a010774e447ea8dcf9294a9702ac146afaf542f4cb6fe73 (m3u4u)",NFL 00: Atlanta Falcons  vs  Cleveland Browns
 http://tvmate.icu:8080/live/g5AB11/525447/208896.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.f77b91e16d0a4384c0c94a30f3909c898cf7c9cbd0c55884d00a84f1ae3e0667 (m3u4u)",NFL 01:  Detroit Lions  vs  Atlanta Falcons
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e67e8d73753702d75df4c1095003d3e01939718dc4ec8e79b5d228d2f88acf20 (m3u4u)",NFL 01:  Chicago Bears  vs  Miami Dolphins
 http://tvmate.icu:8080/live/g5AB11/525447/252010.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.17f145ce1bcdcf1ac7985517026f5e01a73c1ef3272a230e0277eca7aef37db7 (m3u4u)",NFL 02: Green Bay Packers  vs  New Orleans Saints
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.ed1379dbad8fa68f28bf22764d2dd77cbec16984186ad8f2c5c6b417ee41b4d5 (m3u4u)",NFL 02: Denver Broncos  vs  New York Jets
 http://tvmate.icu:8080/live/g5AB11/525447/252011.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.499b7a42627d637b33cdde0bc860361d7af6f61785391595a0f44f7ba309fc61 (m3u4u)",NFL 03: Jacksonville Jaguars  vs  Chicago Bears
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.27bf049d9c53f960dde1f982cbb52476d06c3b276e5f3650f5bc6059949ff05e (m3u4u)",NFL 03:
 http://tvmate.icu:8080/live/g5AB11/525447/252012.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.2b1323d5499e03aa59eaf6244f6a8b98e531838afc7c52e1a40199c96a488ced (m3u4u)",NFL 04 Los Angeles Chargers  vs  Tampa Bay Buccaneers
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.aecc51b6e96f88c666c161c39279f15b749191cb51831726e30738606b79088f (m3u4u)",NFL 04
 http://tvmate.icu:8080/live/g5AB11/525447/252013.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.c869e5a6b56095e5c0263c41b47cbd4a30475975e77e29ca07d7f59d019d4aee (m3u4u)",NFL 05: San Francisco 49ers  vs  New York Giants
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.86e50b4477778e3f70b6551b71e15d8f8a26d43921599941a57cf4f1e24e6d76 (m3u4u)",NFL 05:
 http://tvmate.icu:8080/live/g5AB11/525447/252014.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.31c869d5eeaf16a49c57a1fabae3f2b3d61d3934b8248e539f40378934cdb479 (m3u4u)",NFL 06: Washington Commanders  vs  Tennessee Titans
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.a67f72913546d53c12a58c171629610a7c238e46ccfa3ce4347d4125c05d1bdd (m3u4u)",NFL 06:
 http://tvmate.icu:8080/live/g5AB11/525447/252015.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.bdb5f4ca68807662978dca1387e88527b0d2443a0264e575b0024a2d1880493b (m3u4u)",NFL 07: Miami Dolphins  vs  Denver Broncos
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.878454c8b8f0803def89d5d7a7ebeea99ee2a10bd1d1722c956b31c542da08a1 (m3u4u)",NFL 07:
 http://tvmate.icu:8080/live/g5AB11/525447/252016.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.0bf0d0fc6135fd958c0d888bfc5f1b8f5ce8a9f8f45915404ecc9248c9237b11 (m3u4u)",NFL 08:  Philadelphia Eagles  vs  Arizona Cardinals
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.85e1073aaef615889008c706e1f293d102ed584756f533a095dfff6550424b43 (m3u4u)",NFL 08:
 http://tvmate.icu:8080/live/g5AB11/525447/252017.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.dbf483bed525ad1e01a9749feb94b4ba9c511e7f1a8888555796bef38e472151 (m3u4u)",NFL 09:  Buffalo Bills  vs  New England Patriots
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e878c69b42d4d04bfc19c8cdeddff7c0767c348d361f612a7338a19e1e3a0661 (m3u4u)",NFL 09:
 http://tvmate.icu:8080/live/g5AB11/525447/252018.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.4f3cac1c0ff20af720c406592832d74453a223a322029a419b94fcd9b5132d80 (m3u4u)",NFL 10: Carolina Panthers  vs  Minnesota Vikings
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.404fe484f84cfd97ed65014a1fd7a8a9be3cfcf2d6336507f3cfacdd9f1bc087 (m3u4u)",NFL 10:
 http://tvmate.icu:8080/live/g5AB11/525447/252019.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.46ab6533af0b26bc06a0be02157eb935aeb0f31ef26fee6b643de4ce86b1a7be (m3u4u)",NFL 11: Houston Texans  vs  Pittsburgh Steelers
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.3a826786f9c2f0380babc108082b68140b1ec2ec408c5fe1c145b718852718b5 (m3u4u)",NFL 11:
 http://tvmate.icu:8080/live/g5AB11/525447/252020.ts
 #EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.c7d508e72c61ad2d9f067ce671ddeebc8090731dc17e9cd9863ad7e09373cd6c (m3u4u)",NFL 12:
 http://tvmate.icu:8080/live/g5AB11/525447/252021.ts
@@ -833,20 +833,8 @@ http://tvmate.icu:8080/live/g5AB11/525447/1847.ts
 http://tvmate.icu:8080/live/g5AB11/525447/324434.ts
 #EXTINF:-1 group-title="NCAAF" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="WNBCDT.us (m3u4u)",NBC NY (WNBC)
 http://tvmate.icu:8080/live/g5AB11/525447/46687.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 01 Wake Forest vs Miami 12PM
-http://tvmate.icu:8080/live/g5AB11/525447/335395.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 02 Toledo vs Buffalo 12PM
-http://tvmate.icu:8080/live/g5AB11/525447/335396.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 03 Alabama A&M @ Prairie View A&M 12PM
-http://tvmate.icu:8080/live/g5AB11/525447/335397.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 04 Texas vs Georgia 4pm
-http://tvmate.icu:8080/live/g5AB11/525447/335398.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 05 Indiana vs UCLA 8PM
-http://tvmate.icu:8080/live/g5AB11/525447/335399.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 06 North Texas @ UTSA 8PM
-http://tvmate.icu:8080/live/g5AB11/525447/335400.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 07 Northern Arizona @ South Dakota 10PM
-http://tvmate.icu:8080/live/g5AB11/525447/335401.ts
+#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 01 Mercer @ Montana State 9PM
+http://tvmate.icu:8080/live/g5AB11/525447/335587.ts
 #EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS VEVO MUSIC
 http://tvmate.icu:8080/live/g5AB11/525447/335299.ts
 #EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS VEVO HIP HOP
@@ -873,6 +861,138 @@ http://tvmate.icu:8080/live/g5AB11/525447/335309.ts
 http://tvmate.icu:8080/live/g5AB11/525447/335310.ts
 #EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",US XMAS Christmas Plus
 http://tvmate.icu:8080/live/g5AB11/525447/335313.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",ADULT MILF TV
+http://tvmate.icu:8080/live/g5AB11/525447/335489.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: ALBA 1
+http://tvmate.icu:8080/live/g5AB11/525447/335490.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: ALBA 2
+http://tvmate.icu:8080/live/g5AB11/525447/335491.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: ALBA 3
+http://tvmate.icu:8080/live/g5AB11/525447/335492.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: ALBA 4
+http://tvmate.icu:8080/live/g5AB11/525447/335493.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Anal
+http://tvmate.icu:8080/live/g5AB11/525447/335494.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Asian
+http://tvmate.icu:8080/live/g5AB11/525447/335495.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Babes TV
+http://tvmate.icu:8080/live/g5AB11/525447/335496.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Babes TV RUSSIA
+http://tvmate.icu:8080/live/g5AB11/525447/335497.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Bang U
+http://tvmate.icu:8080/live/g5AB11/525447/335498.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Big Ass
+http://tvmate.icu:8080/live/g5AB11/525447/335499.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Big Dick
+http://tvmate.icu:8080/live/g5AB11/525447/335500.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Big Tits
+http://tvmate.icu:8080/live/g5AB11/525447/335501.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Blonde
+http://tvmate.icu:8080/live/g5AB11/525447/335502.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Blowjob
+http://tvmate.icu:8080/live/g5AB11/525447/335503.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: BRAZZERS
+http://tvmate.icu:8080/live/g5AB11/525447/335504.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Brunette
+http://tvmate.icu:8080/live/g5AB11/525447/335505.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Compilation
+http://tvmate.icu:8080/live/g5AB11/525447/335506.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Cuckold
+http://tvmate.icu:8080/live/g5AB11/525447/335507.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Evil Angel HD
+http://tvmate.icu:8080/live/g5AB11/525447/335508.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Exxxotica TV
+http://tvmate.icu:8080/live/g5AB11/525447/335509.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 1
+http://tvmate.icu:8080/live/g5AB11/525447/335510.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 2
+http://tvmate.icu:8080/live/g5AB11/525447/335511.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 3
+http://tvmate.icu:8080/live/g5AB11/525447/335512.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 4
+http://tvmate.icu:8080/live/g5AB11/525447/335513.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 5
+http://tvmate.icu:8080/live/g5AB11/525447/335514.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 6
+http://tvmate.icu:8080/live/g5AB11/525447/335515.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 7
+http://tvmate.icu:8080/live/g5AB11/525447/335516.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Fetish
+http://tvmate.icu:8080/live/g5AB11/525447/335517.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Gangbang
+http://tvmate.icu:8080/live/g5AB11/525447/335518.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Gay
+http://tvmate.icu:8080/live/g5AB11/525447/335519.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Hardcore
+http://tvmate.icu:8080/live/g5AB11/525447/335520.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: HUSTLER
+http://tvmate.icu:8080/live/g5AB11/525447/335521.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Hustler TV
+http://tvmate.icu:8080/live/g5AB11/525447/335522.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Interracial
+http://tvmate.icu:8080/live/g5AB11/525447/335523.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Latina
+http://tvmate.icu:8080/live/g5AB11/525447/335524.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Leo TV
+http://tvmate.icu:8080/live/g5AB11/525447/335525.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Lesbian
+http://tvmate.icu:8080/live/g5AB11/525447/335526.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Live Cams
+http://tvmate.icu:8080/live/g5AB11/525447/335527.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: MILF
+http://tvmate.icu:8080/live/g5AB11/525447/335528.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse After Midnight
+http://tvmate.icu:8080/live/g5AB11/525447/335529.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Black
+http://tvmate.icu:8080/live/g5AB11/525447/335530.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Gold
+http://tvmate.icu:8080/live/g5AB11/525447/335531.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Naughty Nights
+http://tvmate.icu:8080/live/g5AB11/525447/335532.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Passion
+http://tvmate.icu:8080/live/g5AB11/525447/335533.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Reality TV
+http://tvmate.icu:8080/live/g5AB11/525447/335534.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse TV
+http://tvmate.icu:8080/live/g5AB11/525447/335535.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 1
+http://tvmate.icu:8080/live/g5AB11/525447/335536.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 2
+http://tvmate.icu:8080/live/g5AB11/525447/335537.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 3
+http://tvmate.icu:8080/live/g5AB11/525447/335538.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 4
+http://tvmate.icu:8080/live/g5AB11/525447/335539.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 5
+http://tvmate.icu:8080/live/g5AB11/525447/335540.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 6
+http://tvmate.icu:8080/live/g5AB11/525447/335541.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 7
+http://tvmate.icu:8080/live/g5AB11/525447/335542.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 8
+http://tvmate.icu:8080/live/g5AB11/525447/335543.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pornstar
+http://tvmate.icu:8080/live/g5AB11/525447/335544.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: POV
+http://tvmate.icu:8080/live/g5AB11/525447/335545.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: PURE BABES
+http://tvmate.icu:8080/live/g5AB11/525447/335546.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Rough
+http://tvmate.icu:8080/live/g5AB11/525447/335547.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Russian
+http://tvmate.icu:8080/live/g5AB11/525447/335548.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Teen
+http://tvmate.icu:8080/live/g5AB11/525447/335549.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Threesome
+http://tvmate.icu:8080/live/g5AB11/525447/335550.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: VIVID RED
+http://tvmate.icu:8080/live/g5AB11/525447/335551.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: VIVID TOUCH
+http://tvmate.icu:8080/live/g5AB11/525447/335552.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Vivid TV Europe
+http://tvmate.icu:8080/live/g5AB11/525447/335553.ts
+#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: VIXEN HD
+http://tvmate.icu:8080/live/g5AB11/525447/335554.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270" tvg-id="WBAY-DT.us_locals1.us (src05)",ABC (WBAY)
 http://tvmate.icu:8080/live/g5AB11/525447/135811.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270" tvg-id="WEWS-DT.us_locals1.us (src05)",ABC (WEWS)
@@ -2129,7 +2249,7 @@ http://tvmate.icu:8080/live/g5AB11/525447/86749.ts
 http://tvmate.icu:8080/live/g5AB11/525447/100628.ts
 #EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10112_light_360w_270h.png" tvg-id="chch.ca",CHCH (E) (CA)
 http://tvmate.icu:8080/live/g5AB11/525447/57393.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="chrgd.ca",CHRGD (CA)
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="24taas.ca",CHRGD (CA)
 http://tvmate.icu:8080/live/g5AB11/525447/75653.ts
 #EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="",CITY NEWS TORONTO ON (CA)
 http://tvmate.icu:8080/live/g5AB11/525447/216100.ts
