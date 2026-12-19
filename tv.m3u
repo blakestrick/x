@@ -4,7 +4,7 @@ http://tvmate.icu:8080/live/g5AB11/525447/59056.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270" tvg-id="WSB-DT.us_locals1.us (src05)",ABC ATL (WSB)
 http://tvmate.icu:8080/live/g5AB11/525447/120849.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="KABC.us (m3u4u)",ABC LA (KABC)
-http://tvmate.icu:8080/live/g5AB11/525447/120865.ts
+http://tvmate.icu:8080/live/g5AB11/525447/120866.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="WABC.us (m3u4u)",ABC NY (WABC)
 http://tvmate.icu:8080/live/g5AB11/525447/22990.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-id="ACC.Network.us2.us (src05)",ACC NETWORK
@@ -284,19 +284,11 @@ http://tvmate.icu:8080/live/g5AB11/525447/20073.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="WXIADT.us (m3u4u)",NBC ATL (WXIA)
 http://tvmate.icu:8080/live/g5AB11/525447/121136.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="KNBCDT.us (m3u4u)",NBC LA (KNBC)
-http://tvmate.icu:8080/live/g5AB11/525447/324434.ts
+http://tvmate.icu:8080/live/g5AB11/525447/120743.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="WNBCDT.us (m3u4u)",NBC NY (WNBC)
 http://tvmate.icu:8080/live/g5AB11/525447/46687.ts
-#EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11109_dark_360w_270h.png" tvg-id="NBCSBA.us (m3u4u)",NBC SPORTS BAY AREA
-http://tvmate.icu:8080/live/g5AB11/525447/9900.ts
-#EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49198_dark_360w_270h.png" tvg-id="NBC Sports Boston HD.us (src09)",NBC SPORTS BOSTON
-http://tvmate.icu:8080/live/g5AB11/525447/20939.ts
-#EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45540_light_360w_270h.png" tvg-id="NBSCAHD.us (m3u4u)",NBC SPORTS CALIFORNIA
-http://tvmate.icu:8080/live/g5AB11/525447/20940.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002H5DYN.png_dark_360w_270h.png" tvg-id="NBCSN.us (m3u4u)",NBC SPORTS NETWORK
 http://tvmate.icu:8080/live/g5AB11/525447/20926.ts
-#EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s32571_dark_360w_270h.png" tvg-id="NSPAHD2.us (m3u4u)",NBC SPORTS PHILLY
-http://tvmate.icu:8080/live/g5AB11/525447/20943.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10996_dark_360w_270h.png" tvg-id="NESNST.us (m3u4u)",NESN
 http://tvmate.icu:8080/live/g5AB11/525447/46726.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s87925_light_360w_270h.png" tvg-id="NEWSMX.us (m3u4u)",NEWSMAX TV
@@ -501,140 +493,358 @@ http://tvmate.icu:8080/live/g5AB11/525447/11645.ts
 http://tvmate.icu:8080/live/g5AB11/525447/57972.ts
 #EXTINF:-1 group-title="ALL TV" tvg-logo="http://dtil.tmsimg.com/assets/s70827_ll_h9_ab.png?w=360&h=270" tvg-id="YTV.HD.ca2.ca (src05)",YTV
 http://tvmate.icu:8080/live/g5AB11/525447/63850.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="KABC.us (m3u4u)",ABC LA (KABC)
-http://tvmate.icu:8080/live/g5AB11/525447/324431.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="WABC.us (m3u4u)",ABC NY (WABC)
-http://tvmate.icu:8080/live/g5AB11/525447/22990.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-id="ACC.Network.us2.us (src05)",ACC NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/9273.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58321_dark_360w_270h.png" tvg-id="BIG10HD.us (m3u4u)",BIG TEN NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/9828.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28711_dark_360w_270h.png" tvg-id="KCBSDT.us (m3u4u)",CBS LA (KCBS)
-http://tvmate.icu:8080/live/g5AB11/525447/324432.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28711_dark_360w_270h.png" tvg-id="WCBSDT.us (m3u4u)",CBS NY (WCBS)
-http://tvmate.icu:8080/live/g5AB11/525447/46754.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png" tvg-id="CBSSN.us (m3u4u)",CBS SPORTS NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/10454.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_white_360w_270h.png" tvg-id="ESPN.us (m3u4u)",ESPN
-http://tvmate.icu:8080/live/g5AB11/525447/14197.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_white_360w_270h.png" tvg-id="ESPN.us (m3u4u)",ESPN ALTERNATE
-http://tvmate.icu:8080/live/g5AB11/525447/9802.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12444_dark_360w_270h.png" tvg-id="ESPN2.us (m3u4u)",ESPN 2
-http://tvmate.icu:8080/live/g5AB11/525447/2210.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-id="SEC.Network.HD.us2.us (src05)",ESPN SEC NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/17608.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45654_light_360w_270h.png" tvg-id="ESPNU.us (m3u4u)",ESPNU
-http://tvmate.icu:8080/live/g5AB11/525447/10255.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16485_white_360w_270h.png" tvg-id="ESPNEWS.us (m3u4u)",ESPNEWS
-http://tvmate.icu:8080/live/g5AB11/525447/17707.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" tvg-id="ESPN8.The.Ocho.us2.us (src05)",ESPN8: THE OCHO
-http://tvmate.icu:8080/live/g5AB11/525447/329471.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s152131_dark_360w_270h.png" tvg-id="F1TV.us (m3u4u)",F1 CHANNEL
-http://tvmate.icu:8080/live/g5AB11/525447/317107.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s103679_h15_ab.png" tvg-id="FanDuel.TV.us (src05)",FANDUEL TV
-http://tvmate.icu:8080/live/g5AB11/525447/10259.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_white_360w_270h.png" tvg-id="KTTVDT.us (m3u4u)",FOX LA (KTTV)
-http://tvmate.icu:8080/live/g5AB11/525447/324433.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_white_360w_270h.png" tvg-id="WNYWDT.us (m3u4u)",FOX NY (WNYW)
-http://tvmate.icu:8080/live/g5AB11/525447/120750.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-id="FS1.Fox.Sports.1.HD.us2.us (src05)",FOX SPORTS 1
-http://tvmate.icu:8080/live/g5AB11/525447/1846.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s59305_ll_h15_aa.png?w=360&h=270" tvg-id="FS2.Fox.Sports.2.HD.us2.us (src05)",FOX SPORTS 2
-http://tvmate.icu:8080/live/g5AB11/525447/1847.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002RFQBE.png_light_360w_270h.png" tvg-id="GOLFHD.us (m3u4u)",GOLF CHANNEL
-http://tvmate.icu:8080/live/g5AB11/525447/9806.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s128535_light_360w_270h.png" tvg-id="HBCUGO.us (m3u4u)",HBCU GO
-http://tvmate.icu:8080/live/g5AB11/525447/209775.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s113768_white_360w_270h.png" tvg-id="MSNNF.us (m3u4u)",MARQUEE SPORTS NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/13379.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002QC9BG.png_gray_360w_270h.png" tvg-id="MASNHD.us (m3u4u)",MASN
-http://tvmate.icu:8080/live/g5AB11/525447/65697.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10979_gray_360w_270h.png" tvg-id="MSGN.us (m3u4u)",MSG
-http://tvmate.icu:8080/live/g5AB11/525447/21090.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s11105_h15_ac.png" tvg-id="MSG.Plus.us2.us (src05)",MSG PLUS
-http://tvmate.icu:8080/live/g5AB11/525447/9276.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s70283_gray_360w_270h.png" tvg-id="MSG2HD.us (m3u4u)",MSG2
-http://tvmate.icu:8080/live/g5AB11/525447/21089.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="KNBCDT.us (m3u4u)",NBC LA (KNBC)
-http://tvmate.icu:8080/live/g5AB11/525447/324434.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="WNBCDT.us (m3u4u)",NBC NY (WNBC)
-http://tvmate.icu:8080/live/g5AB11/525447/46687.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11109_dark_360w_270h.png" tvg-id="NBCSBA.us (m3u4u)",NBC SPORTS BAY AREA
-http://tvmate.icu:8080/live/g5AB11/525447/9900.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49198_dark_360w_270h.png" tvg-id="NBC Sports Boston HD.us (src09)",NBC SPORTS BOSTON
-http://tvmate.icu:8080/live/g5AB11/525447/20939.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45540_light_360w_270h.png" tvg-id="NBSCAHD.us (m3u4u)",NBC SPORTS CALIFORNIA (A)
-http://tvmate.icu:8080/live/g5AB11/525447/20940.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002H5DYN.png_dark_360w_270h.png" tvg-id="NBCSN.us (m3u4u)",NBC SPORTS NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/20926.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-id="NBC.Sports.Now.us2.us (src05)",NBC SPORTS NOW
-http://tvmate.icu:8080/live/g5AB11/525447/46725.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s32571_dark_360w_270h.png" tvg-id="NSPAHD2.us (m3u4u)",NBC SPORTS PHILLY
-http://tvmate.icu:8080/live/g5AB11/525447/20943.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/NBC_Sports_Washington.png" tvg-id="",NBC SPORTS WASHINGTON
-http://tvmate.icu:8080/live/g5AB11/525447/20944.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s63516_h15_ab.png" tvg-id="NESN+.New.England.Sports.Network.Plus.us2.us (src05)",NESN PLUS
-http://tvmate.icu:8080/live/g5AB11/525447/161451.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/18431403.png" tvg-id="onesoccer.ca",ONE SOCCER
-http://tvmate.icu:8080/live/g5AB11/525447/135810.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s123995_white_360w_270h.png" tvg-id="REDBL.us (m3u4u)",RED BULL TV
-http://tvmate.icu:8080/live/g5AB11/525447/317110.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s61090_ll_h15_aa.png?w=360&h=270" tvg-id="ROOT.Sports.Northwest.HD.us2.us (src05)",ROOT SPORTS NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/85232.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s107319_gray_360w_270h.png" tvg-id="sky.sports.arena.uk",SKY SPORTS ARENA
-http://tvmate.icu:8080/live/g5AB11/525447/35238.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/x470.png" tvg-id="SkySportsCricket.uk (src09)",SKY SPORTS CRICKET
-http://tvmate.icu:8080/live/g5AB11/525447/45940.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s117233_white_360w_270h.png" tvg-id="SkySpF1.uk (src01)",SKY SPORTS F1
-http://tvmate.icu:8080/live/g5AB11/525447/35244.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/x472.png" tvg-id="SkySportsGolf.uk (src09)",SKY SPORTS GOLF
-http://tvmate.icu:8080/live/g5AB11/525447/35240.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/x468.png" tvg-id="SkySportsMainEvent.uk (src09)",SKY SPORTS MAIN EVENT
-http://tvmate.icu:8080/live/g5AB11/525447/35243.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG0027JYG2.png_dark_360w_270h.png" tvg-id="SSPONE.uk (m3u4u)",SKY SPORTS NEWS
-http://tvmate.icu:8080/live/g5AB11/525447/35241.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/x481.png" tvg-id="SkySportsRacing.uk (src09)",SKY SPORTS RACING
-http://tvmate.icu:8080/live/g5AB11/525447/76842.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s87024_ll_h15_aa.png?w=360&h=270" tvg-id="Spectrum.SportsNet.LA.Dodgers.HD.us2.us (src05)",SPECTRUM SPORTSNET LA DODGERS
-http://tvmate.icu:8080/live/g5AB11/525447/31636.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s77376_ll_h15_ab.png?w=360&h=270" tvg-id="Spectrum.SportsNet.Lakers.HD.us2.us (src05)",SPECTRUM SPORTSNET LAKERS
-http://tvmate.icu:8080/live/g5AB11/525447/20946.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s20203_dark_360w_270h.png" tvg-id="SN360.ca (m3u4u)",SPORTSNET 360
-http://tvmate.icu:8080/live/g5AB11/525447/2219.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s70394_dark_360w_270h.png" tvg-id="RSEHBO.ca (m3u4u)",SPORTSNET EAST
-http://tvmate.icu:8080/live/g5AB11/525447/41836.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s50038_ll_h9_aa.png?w=360&h=270" tvg-id="SNY.SportsNet.New.York.HD.us2.us (src05)",SPORTSNET NEW YORK (SNY)
-http://tvmate.icu:8080/live/g5AB11/525447/20938.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s68858_ll_h15_aa.png?w=360&h=270" tvg-id="Sportsnet.One.ca2.ca (src05)",SPORTSNET ONE
-http://tvmate.icu:8080/live/g5AB11/525447/10247.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18799_gray_360w_270h.png" tvg-id="Sportsnet (Ontario) HD.us (src09)",SPORTSNET ONTARIO
-http://tvmate.icu:8080/live/g5AB11/525447/11649.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18801_gray_360w_270h.png" tvg-id="SNP.ca (m3u4u)",SPORTSNET PACIFIC
-http://tvmate.icu:8080/live/g5AB11/525447/9860.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s26028_white_360w_270h.png" tvg-id="SNPT.us (m3u4u)",SPORTSNET PITTSBURGH
-http://tvmate.icu:8080/live/g5AB11/525447/108178.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18801_gray_360w_270h.png" tvg-id="SNP.ca (m3u4u)",SPORTSNET WEST
-http://tvmate.icu:8080/live/g5AB11/525447/20975.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s57735_light_360w_270h.png" tvg-id="SNWL.ca (m3u4u)",SPORTSNET WORLD
-http://tvmate.icu:8080/live/g5AB11/525447/75675.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002ES74W.png_light_360w_270h.png" tvg-id="TENNIS.us (m3u4u)",TENNIS CHANNEL
-http://tvmate.icu:8080/live/g5AB11/525447/20184.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11182_light_360w_270h.png" tvg-id="TSN1.ca",TSN 1
-http://tvmate.icu:8080/live/g5AB11/525447/57292.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18990_dark_360w_270h.png" tvg-id="TSN2.ca",TSN 2
-http://tvmate.icu:8080/live/g5AB11/525447/16129.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90119_light_360w_270h.png" tvg-id="TSN3HD.ca",TSN 3
-http://tvmate.icu:8080/live/g5AB11/525447/10389.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90122_dark_360w_270h.png" tvg-id="TSN4.ca",TSN 4
-http://tvmate.icu:8080/live/g5AB11/525447/16130.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90124_dark_360w_270h.png" tvg-id="TSN5.ca (m3u4u)",TSN 5
-http://tvmate.icu:8080/live/g5AB11/525447/16131.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/17417008.png" tvg-id="WILLOW.ca (src09)",WILLOW CRICKET
-http://tvmate.icu:8080/live/g5AB11/525447/58847.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="https://seeklogo.com/images/W/wwe-logo-71A46059D8-seeklogo.com.png" tvg-id="WWE.Network.us2.us (src05)",WRESTLEMANIA 24/7
-http://tvmate.icu:8080/live/g5AB11/525447/11645.ts
-#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-id="Yes.Network.us2.us (src05)",YES NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/57972.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x172.png" tvg-id="AandECANADAHD.ca (src09)",A&E (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57264.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x172.png" tvg-id="AandECANADAHD.ca (src09)",A&E (CA)2
+http://tvmate.icu:8080/live/g5AB11/525447/57476.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1543.png" tvg-id="ABCSPARKHD.ca (src09)",ABC SPARK (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57375.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416300.png" tvg-id="AMCHD.ca (src09)",AMC (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57376.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16331_dark_360w_270h.png" tvg-id="Ap",ANIMAL PLANET (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57377.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416304.png" tvg-id="APTN.ca (src09)",APTN (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57320.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416329.png" tvg-id="BBCEARTHHD.ca (src09)",BBC EARTH (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/99621.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1548.png" tvg-id="BBCWORLDNEWS.ca (src09)",BBC WORLD NEWS (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/139752.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s20709_light_360w_270h.png" tvg-id="bnn.ca",BNN BLOOMBERG HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57358.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10057_dark_360w_270h.png" tvg-id="bravo.us",BRAVO (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57379.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cbcfredericton.ca",CBC  NEW BRUNSWICK / FREDERICTON NB (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/217655.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15939_white_360w_270h.png" tvg-id="cbccalgary.ca",CBC CALGARY HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57381.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cbccharlottetown.ca",CBC CHARLOTTETOWN HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57382.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10084_gray_360w_270h.png" tvg-id="cbcedmonton.ca",CBC EDMONTON (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57384.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14724_dark_360w_270h.png" tvg-id="cbchalifax.ca",CBC HALIFAX HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57385.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cbcmontreal.ca",CBC MONTREAL HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57387.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s122185_white_360w_270h.png" tvg-id="cbcnews.ca",CBC NEWS NETWORK (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57304.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10097_white_360w_270h.png" tvg-id="cbcottawa.ca",CBC OTTAWA (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57305.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10084_gray_360w_270h.png" tvg-id="cbctoronto.ca",CBC TORONTO (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57306.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10084_gray_360w_270h.png" tvg-id="cbcvancouver.ca",CBC VANCOUVER (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57391.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cbcwindsor.ca",CBC WINDSOR (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/86749.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10084_gray_360w_270h.png" tvg-id="cbcwinnipeg.ca",CBC WINNIPEG (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/100628.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10112_light_360w_270h.png" tvg-id="chch.ca",CHCH (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57393.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="24taas.ca",CHRGD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/75653.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="",CITY NEWS TORONTO ON (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/216100.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="citytvcalgary.ca",CITY TV CALGARY (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/75652.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1470.png" tvg-id="citytvtoronto.ca",CITY TV TORONTO (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57394.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="citytvvancouverqc.ca",CITY TV VANCOUVER (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57395.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="citytvwinnipeg.ca",CITY TV WINNIPEG (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/100631.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15072_gray_360w_270h.png" tvg-id="cmt.ca",CMT (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57258.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10142_gray_360w_270h.png" tvg-id="cnn.ca",CNN (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47213.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10142_gray_360w_270h.png" tvg-id="cnn.ca",CNN (CA)2
+http://tvmate.icu:8080/live/g5AB11/525447/57398.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s30156_white_360w_270h.png" tvg-id="24taas.ca",COOKING CHANNEL (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/107960.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cottagelife.ca",COTTAGE LIFE HD (B) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47217.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 FHD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47218.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57345.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 HD (CA)2
+http://tvmate.icu:8080/live/g5AB11/525447/57257.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 NEWS HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57357.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 NEWS HD (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57401.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cpacottawaen.ca",CPAC (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57402.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cpacottawaen.ca",CPAC ENGLISH (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57352.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17608_gray_360w_270h.png" tvg-id="cpac.ca",CPAC HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57351.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416395.png" tvg-id="CRAVE1EAST.ca (src09)",CRAVE 1 (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57309.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416397.png" tvg-id="CRAVE2EASTHD.ca (src09)",CRAVE 2 (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57310.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416398.png" tvg-id="CRAVE3EASTHD.ca (src09)",CRAVE 3 (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57322.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416399.png" tvg-id="CRAVE4HD.ca (src09)",CRAVE 4 (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57311.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2025/03/26/08/42/41/xl_crime_light.png" tvg-id="crimeinvestigation.ca",CRIME & INVESTIGATION (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57256.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1460.png" tvg-id="ctv2london.ca",CTV 2 LONDON HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/58546.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1460.png" tvg-id="ctv2london.ca",CTV 2 OTTAWA (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/332337.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1456.png" tvg-id="CTV2BARRIEHD.ca (src09)",CTV BARRIE ONTARIO HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57373.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10108_light_360w_270h.png" tvg-id="CFCN.ca (m3u4u)",CTV CALGARY (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57964.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="http://dtil.tmsimg.com/assets/s76863_ll_h15_ab.png?w=360&h=270" tvg-id="CTV.COMEDY.CHANNEL.ca2.ca (src05)",CTV COMEDY CHANNEL (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57408.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15176_dark_360w_270h.png" tvg-id="DRAMAS.ca (m3u4u)",CTV DRAMA CHANNEL (R) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57254.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1454.png" tvg-id="ctvedmonton.ca",CTV EDMONTON ALBERTA HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/58725.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1434.png" tvg-id="CTVHALIFAXHD.ca (src09)",CTV HALIFAX (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/188777.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvhalifax.ca",CTV HALIFAX NOVA SCOTIA HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57410.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="",CTV HALIFAX NOVA SCOTIA HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/188776.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvkitchener.ca",CTV KITCHENER (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/58557.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvlifechannel.ca",CTV LIFE (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/116506.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvmontreal.ca",CTV MONTREAL HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47234.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17615_gray_360w_270h.png" tvg-id="NEWSNET.ca (m3u4u)",CTV NEWS CHANNEL HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57350.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvottawa.ca",CTV OTTAWA (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47237.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvregina.ca",CTV REGINA SASKATCHEWAN HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/66381.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctv.saskatoon.ca",CTV SASKATOON SASKATCHEWAN HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/66382.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1446.png" tvg-id="CTVSCIFIHD.ca (src09)",CTV SCI-FI (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57464.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvscifichannel.ca",CTV SCI-FI CHANNEL (B) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57253.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvsudbury.ca",CTV SUDBURY ONTARIO HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/100454.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvtimmins.ca",CTV TIMMINS ONTARIO HD (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/100455.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvtoronto.ca",CTV TORONTO HD (R) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47296.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10135_gray_360w_270h.png" tvg-id="ASN.ca (m3u4u)",CTV TWO ATLANTIC (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/79547.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvwinnipeg.ca",CTV WINNIPEG (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/100630.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvvancouver.ca",CTV2 VANCOUVER (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57316.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="chekvancouverisland.ca",CTV2 VANCOUVER ISLAND (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/136612.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctv2windsor.ca",CTV2 WINDSOR HD (B) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/77165.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416455.png" tvg-id="dejaview.ca",DEJAVIEW HD (B) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/122001.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416456.png" tvg-id="discoverychannel.ca",DISCOVERY CHANNEL (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57252.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24282_dark_360w_270h.png" tvg-id="discoveryscience.ca",DISCOVERY SCIENCE (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57418.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s167587_light_360w_270h.png" tvg-id="24taas.ca",DIY NETWORK FHD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47258.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="documentarychannel.ca",DOCUMENTARY HD (B) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/148610.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="eentertainment.ca",E! (R) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57422.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="eentertainment.ca",E! CANADA HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57249.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s167587_light_360w_270h.png" tvg-id="24taas.ca",FOOD NETWORK (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57247.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://watch.foxtel.com.au/app/imageHelper.php?id=542987:206:CHANNEL:IMAGE:png&w=400" tvg-id="foxnews.us",FOX NEWS (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47281.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416495.png" tvg-id="fx.ca",FX HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57268.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416496.png" tvg-id="fxx.ca",FXX (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57429.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416498.png" tvg-id="GameShowNetwork.ca (src09)",GAME SHOW NETWORK HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57430.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s83272_gray_360w_270h.png" tvg-id="ginxesportstvcanada.ca",GINX ESPORTS TV (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57431.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63639_dark_360w_270h.png" tvg-id="globalcalgary.ca",GLOBAL CALGARY (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/115349.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globaldurham.ca",GLOBAL DURHAM (CHEX-DT-2) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/100453.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globaledmonton.ca",GLOBAL EDMONTON (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/132271.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globaledmonton.ca",GLOBAL EDMONTON NEWS (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/58724.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s146047_dark_360w_270h.png" tvg-id="CAGNEHA.ca (m3u4u)",GLOBAL HALIFAX NEWS (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57434.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17396_dark_360w_270h.png" tvg-id="",GLOBAL MARITIMES HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/171954.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globalmontreal.ca",GLOBAL MONTERIAL NEWS (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/136641.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globalmontreal.ca",GLOBAL MONTREAL HD (B) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/136640.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63639_dark_360w_270h.png" tvg-id="globalcalgary.ca",GLOBAL NEWS CALGARY (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/111067.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="global.kingston.on.ca",GLOBAL NEWS KINGSTON (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57432.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globalregina.ca",GLOBAL NEWS REGINA (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/66384.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416519.png" tvg-id="globalwinnipeg.ca",GLOBAL NEWS WINNIPEG (D) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/100629.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="",GLOBAL PETERBOROUGH NEWS (E) (2) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/137681.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="global.peterborough.on.ca",GLOBAL PETERBOROUGH NEWS (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/85269.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globalsaskatoon.ca",GLOBAL SASKATOON (B) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/66383.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s44792_white_360w_270h.png" tvg-id="globaltoronto.ca",GLOBAL TORONTO (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57435.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416503.png" tvg-id="globalbc.ca",GLOBAL VANCOUVER (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57436.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002RFK5G.png_white_360w_270h.png" tvg-id="golfchannel.us",GOLF CHANNEL HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57362.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s98727_dark_360w_270h.png" tvg-id="history2.ca",H2 HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/210450.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="hbo.ca",HBO 1 (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57437.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416527.png" tvg-id="hbo2.ca",HBO 2 (R) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57438.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416528.png" tvg-id="hgtv.ca",HGTV (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57273.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s83593_gray_360w_270h.png" tvg-id="historychannel.ca",HISTORY (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47302.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s83593_gray_360w_270h.png" tvg-id="historychannel.ca",HISTORY (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57272.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10145_gray_360w_270h.png" tvg-id="hln.ca",HLN (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57441.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s82801_gray_360w_270h.png" tvg-id="hpitv.ca",HPITV EAST HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/173131.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="investigationdiscovery.ca",INVESTIGATION DISCOVERY HD (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57442.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10918_white_360w_270h.png" tvg-id="lifetimetv.ca",LIFETIME (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57271.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s82808_dark_360w_270h.png" tvg-id="a3cine.us",LIFETIME MOVIE NETWORK (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57444.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s128066_dark_360w_270h.png" tvg-id="lovenature.ca",LOVE NATURE HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47324.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416579.png" tvg-id="makeful.ca",MAKEFUL (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57270.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s27125_light_360w_270h.png" tvg-id="movietime.ca",MOVIETIME HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47331.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16300_white_360w_270h.png" tvg-id="msnbc.us",MSNBC (R) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47332.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s80924_dark_360w_270h.png" tvg-id="mtv.ca",MTV (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57446.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s80924_dark_360w_270h.png" tvg-id="mtv.ca",MTV HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57368.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="mtv2.ca",MTV2 (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57447.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002GNVHV.png_dark_360w_270h.png" tvg-id="muchmusic.ca",MUCH MUSIC (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/215268.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s66804_gray_360w_270h.png" tvg-id="natgeowild.ca",NATIONAL GEOGRAPHIC WILD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57280.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="natgeo.ca",NATIONAL GEOGRAPHICS (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57281.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45399_dark_360w_270h.png" tvg-id="nflnetworkcanada.ca",NFL NETWORK HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47346.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3731.png" tvg-id="",NTD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/58023.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ntvcjon.ca",NTV ST. JOHN`S (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57478.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s167587_light_360w_270h.png" tvg-id="24taas.ca",OLN (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57366.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10105_white_360w_270h.png" tvg-id="omni1.ca",OMNI1 HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57365.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x579.png" tvg-id="oprahwinfreynetwork.ca",OWN (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57277.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="5.ca",PBS HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57276.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="peachtree.ca",PEACHTREE TV HD (R) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47362.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416718.png" tvg-id="showcase.ca",SHOWCASE HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47366.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/18431505.png" tvg-id="silverscreenclassics.ca",SILVER SCREEN (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/107190.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15181_gray_360w_270h.png" tvg-id="slice.ca",SLICE TV (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57274.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="smithsonian.ca",SMITHSONIAN CHANNEL (B) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47369.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="sportsnet360.ca",SPORTSNET 360 (HD) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57299.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="sportsneteast.ca",SPORTSNET EAST HD (F) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57298.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="sportsnetone.ca",SPORTSNET ONE (FHD) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57297.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="sportsnetone.ca",SPORTSNET ONE (HD) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47379.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18799_gray_360w_270h.png" tvg-id="sportsnetontario.ca",SPORTSNET ONTARIO (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57463.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18799_gray_360w_270h.png" tvg-id="sportsnetontario.ca",SPORTSNET ONTARIO HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57296.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s20725_light_360w_270h.png" tvg-id="2mmaroc.ca",SPORTSNET PACIFIC HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47387.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s61742_gray_360w_270h.png" tvg-id="sportsnetwest.ca",SPORTSNET WEST (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57300.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="todaysshoppingchoice.ca",THE SHOPPING CHANNEL (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57370.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/18431726.png" tvg-id="tlc.ca",TLC (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57290.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="travelescape.ca",TRAVEL ESCAPE (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/108136.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11182_light_360w_270h.png" tvg-id="tsn1.ca",TSN 1 (R) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47440.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18990_dark_360w_270h.png" tvg-id="tsn2.ca",TSN 2 HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47442.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90118_gray_360w_270h.png" tvg-id="tsn3.ca",TSN 3 HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/47444.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90122_dark_360w_270h.png" tvg-id="tsn4.ca",TSN 4 (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/66783.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90124_dark_360w_270h.png" tvg-id="tsn5.ca",TSN 5 (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57467.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="tvo.ca",TV ONTARIO HD (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57369.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11220_dark_360w_270h.png" tvg-id="vision.ca",VISION (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57468.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="wnetwork.ca",W NETWORK EAST (E) (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57284.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="theweathernetwork.ca",WEATHER NETWORK TORONTO (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57470.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45324_light_360w_270h.png" tvg-id="wild.ca",WILD TV (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/100456.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63234_white_360w_270h.png" tvg-id="wfn.world.fishing.network.ca",WORLD FISHING NETWORK (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57471.ts
+#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17417013.png" tvg-id="yestv.ca",YES TV (CA)
+http://tvmate.icu:8080/live/g5AB11/525447/57472.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS VEVO MUSIC
+http://tvmate.icu:8080/live/g5AB11/525447/335299.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS VEVO HIP HOP
+http://tvmate.icu:8080/live/g5AB11/525447/335300.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS VEVO BEST HITS
+http://tvmate.icu:8080/live/g5AB11/525447/335301.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS THE CAROLER CHALLENGE
+http://tvmate.icu:8080/live/g5AB11/525447/335302.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS SUGAR RUSH
+http://tvmate.icu:8080/live/g5AB11/525447/335303.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS NAILED IT! HOLIDAY
+http://tvmate.icu:8080/live/g5AB11/525447/335304.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS HOLIDAY YULE LOG
+http://tvmate.icu:8080/live/g5AB11/525447/335305.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS HOLIDAY WARS
+http://tvmate.icu:8080/live/g5AB11/525447/335306.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS GREAT LIGHT FIGHT
+http://tvmate.icu:8080/live/g5AB11/525447/335307.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS MOVIES
+http://tvmate.icu:8080/live/g5AB11/525447/335308.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS COOKIE CHALLENGE
+http://tvmate.icu:8080/live/g5AB11/525447/335309.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",XMAS CARTOONS
+http://tvmate.icu:8080/live/g5AB11/525447/335310.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",US XMAS Christmas Plus
+http://tvmate.icu:8080/live/g5AB11/525447/335313.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",US (FD) Christmas Plus
+http://tvmate.icu:8080/live/g5AB11/525447/335620.ts
+#EXTINF:-1 group-title="CHRISTMAS" tvg-logo="" tvg-id="",US (FD) Holiday Yule Log
+http://tvmate.icu:8080/live/g5AB11/525447/335621.ts
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s21883_dark_360w_270h.png" tvg-id="BOOM.us (m3u4u)",BOOMERANG
 http://tvmate.icu:8080/live/g5AB11/525447/14741.ts
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://images.open-epg.com/17416346.png" tvg-id="cartoonnetwork.ca",CARTOON NETWORK (CA)
@@ -667,332 +877,6 @@ http://tvmate.icu:8080/live/g5AB11/525447/140004.ts
 http://tvmate.icu:8080/live/g5AB11/525447/57371.ts
 #EXTINF:-1 group-title="KIDS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12045_gray_360w_270h.png" tvg-id="YTV.ca (m3u4u)",YTV
 http://tvmate.icu:8080/live/g5AB11/525447/63850.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10120_white_360w_270h.png" tvg-id="5 Star MAX.us (src09)",CINEMAX 5STARMAX
-http://tvmate.icu:8080/live/g5AB11/525447/13381.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BC3L.png?w=360&h=270" tvg-id="ActionMAX.HD.us2.us (src05)",CINEMAX ACTIONMAX
-http://tvmate.icu:8080/live/g5AB11/525447/21013.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10120_white_360w_270h.png" tvg-id="MAX.us (m3u4u)",CINEMAX EAST
-http://tvmate.icu:8080/live/g5AB11/525447/13380.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://p.kindpng.com/picc/s/83-836958_more-max-hdtv-cinemax-hd-png-download.png" tvg-id="More MAX.us (src09)",CINEMAX MOREMAX
-http://tvmate.icu:8080/live/g5AB11/525447/17776.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10120_white_360w_270h.png" tvg-id="Outer MAX.us (src09)",CINEMAX OUTERMAX
-http://tvmate.icu:8080/live/g5AB11/525447/21012.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10240_gray_360w_270h.png" tvg-id="HBO.us (m3u4u)",HBO
-http://tvmate.icu:8080/live/g5AB11/525447/9264.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBSR.png?w=360&h=270" tvg-id="HBO2.HD.us2.us (src05)",HBO 2
-http://tvmate.icu:8080/live/g5AB11/525447/9816.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18429_white_360w_270h.png" tvg-id="HBOC.us (m3u4u)",HBO COMEDY
-http://tvmate.icu:8080/live/g5AB11/525447/17773.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s34879_white_360w_270h.png" tvg-id="HBO Family.us (src09)",HBO FAMILY
-http://tvmate.icu:8080/live/g5AB11/525447/17772.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBV6.png?w=360&h=270" tvg-id="HBO.Signature.HD.us2.us (src05)",HBO SIGNATURE
-http://tvmate.icu:8080/live/g5AB11/525447/9266.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBXT.png?w=360&h=270" tvg-id="HBO.Zone.HD.us2.us (src05)",HBO ZONE
-http://tvmate.icu:8080/live/g5AB11/525447/9265.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s33668_ll_h15_ae.png?w=360&h=270" tvg-id="HDNet.Movies.us2.us (src05)",HDNET MOVIES
-http://tvmate.icu:8080/live/g5AB11/525447/16265.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18480_white_360w_270h.png" tvg-id="LMN.us (m3u4u)",LIFETIME MOVIE NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/20863.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s65687_ll_h15_ag.png?w=360&h=270" tvg-id="MGM+.HD.us2.us (src05)",MGM+
-http://tvmate.icu:8080/live/g5AB11/525447/13214.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s68409_ll_h15_ad.png?w=360&h=270" tvg-id="MGM+.Drive-In.us2.us (src05)",MGM+ DRIVE IN
-http://tvmate.icu:8080/live/g5AB11/525447/14193.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s67929_ll_h15_ad.png?w=360&h=270" tvg-id="MGM+.Hits.HD.us2.us (src05)",MGM+ HITS
-http://tvmate.icu:8080/live/g5AB11/525447/12744.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s74073_ll_h15_ad.png?w=360&h=270" tvg-id="MGM+.Marquee.HD.us2.us (src05)",MGM+ MARQUEE
-http://tvmate.icu:8080/live/g5AB11/525447/12730.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s15295_ll_h15_ac.png?w=360&h=270" tvg-id="MoviePlex.HD.us2.us (src05)",MOVIEPLEX
-http://tvmate.icu:8080/live/g5AB11/525447/1829.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65791_dark_360w_270h.png" tvg-id="RETROHD.us (m3u4u)",RETROPLEX
-http://tvmate.icu:8080/live/g5AB11/525447/66379.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s21868_dark_360w_270h.png" tvg-id="PARSHOH.us (m3u4u)",SHOWTIME
-http://tvmate.icu:8080/live/g5AB11/525447/46214.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58533_dark_360w_270h.png" tvg-id="SHO2HD.us (m3u4u)",SHOWTIME 2
-http://tvmate.icu:8080/live/g5AB11/525447/13219.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18086_gray_360w_270h.png" tvg-id="SHOWX.us (m3u4u)",SHOWTIME EXTREME
-http://tvmate.icu:8080/live/g5AB11/525447/13220.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s25274_dark_360w_270h.png" tvg-id="FAMZ.us (m3u4u)",SHOWTIME FAMILY ZONE
-http://tvmate.icu:8080/live/g5AB11/525447/13481.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s25270_dark_360w_270h.png" tvg-id="NEXT.us (m3u4u)",SHOWTIME NEXT
-http://tvmate.icu:8080/live/g5AB11/525447/9316.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s25272_dark_360w_270h.png" tvg-id="WOMEN.us (m3u4u)",SHOWTIME WOMEN
-http://tvmate.icu:8080/live/g5AB11/525447/17778.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24031_light_360w_270h.png" tvg-id="SCINACT.uk (m3u4u)",SKY CINEMA ACTION
-http://tvmate.icu:8080/live/g5AB11/525447/35254.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24039_dark_360w_270h.png" tvg-id="SCINCOM.uk (m3u4u)",SKY CINEMA COMEDY
-http://tvmate.icu:8080/live/g5AB11/525447/35253.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24032_light_360w_270h.png" tvg-id="SCINDRA.uk (m3u4u)",SKY CINEMA DRAMA
-http://tvmate.icu:8080/live/g5AB11/525447/35251.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1815.png" tvg-id="Sky.Greats.uk (src05)",SKY CINEMA GREATS
-http://tvmate.icu:8080/live/g5AB11/525447/35249.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1409.png" tvg-id="Sky.Premiere.uk (src05)",SKY CINEMA PREMIER
-http://tvmate.icu:8080/live/g5AB11/525447/35256.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://images.open-epg.com/x504.png" tvg-id="SkyCinemaSciFiandHorror.uk (src09)",SKY CINEMA SCIFI & HORROR FHD
-http://tvmate.icu:8080/live/g5AB11/525447/35248.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s56140_dark_360w_270h.png" tvg-id="SCINTHR.uk (m3u4u)",SKY CINEMA THRILLER
-http://tvmate.icu:8080/live/g5AB11/525447/35252.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s69091_light_360w_270h.png" tvg-id="SONY.us (m3u4u)",SONY MOVIES
-http://tvmate.icu:8080/live/g5AB11/525447/2214.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s34941_ll_h15_ac.png?w=360&h=270" tvg-id="Starz.HD.us2.us (src05)",STARZ
-http://tvmate.icu:8080/live/g5AB11/525447/9299.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s19634_gray_360w_270h.png" tvg-id="STZCI.us (m3u4u)",STARZ CINEMA
-http://tvmate.icu:8080/live/g5AB11/525447/17775.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s67236_dark_360w_270h.png" tvg-id="STRZCIH.us (m3u4u)",STARZ CINEMA (A)
-http://tvmate.icu:8080/live/g5AB11/525447/9301.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s57573_light_360w_270h.png" tvg-id="Starz Edge.us (src09)",STARZ EDGE
-http://tvmate.icu:8080/live/g5AB11/525447/16143.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14870_white_360w_270h.png" tvg-id="Starz Encore Black.us (src09)",STARZ ENCORE BLACK
-http://tvmate.icu:8080/live/g5AB11/525447/16141.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14765_light_360w_270h.png" tvg-id="Starz Encore Westerns.us (src09)",STARZ ENCORE WESTERNS
-http://tvmate.icu:8080/live/g5AB11/525447/16263.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16833_white_360w_270h.png" tvg-id="STZIB.us (m3u4u)",STARZ IN BLACK
-http://tvmate.icu:8080/live/g5AB11/525447/17779.ts
-#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s12719_ll_h15_ac.png?w=360&h=270" tvg-id="Starz.(Pacific).us2.us (src05)",STARZ WEST
-http://tvmate.icu:8080/live/g5AB11/525447/21091.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45399_dark_360w_270h.png" tvg-id="NFLHD.us (m3u4u)",NFL NETWORK 1
-http://tvmate.icu:8080/live/g5AB11/525447/83724.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45399_dark_360w_270h.png" tvg-id="NFLHD.us (m3u4u)",NFL NETWORK 2
-http://tvmate.icu:8080/live/g5AB11/525447/159091.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45399_dark_360w_270h.png" tvg-id="NFLHD.us (m3u4u)",NFL NETWORK 3
-http://tvmate.icu:8080/live/g5AB11/525447/159117.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 1
-http://tvmate.icu:8080/live/g5AB11/525447/159118.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 2
-http://tvmate.icu:8080/live/g5AB11/525447/159119.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 3
-http://tvmate.icu:8080/live/g5AB11/525447/159120.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 4
-http://tvmate.icu:8080/live/g5AB11/525447/208830.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.caefcc1847433b2f4a010774e447ea8dcf9294a9702ac146afaf542f4cb6fe73 (m3u4u)",NFL 00: Atlanta Falcons  vs  Cleveland Browns
-http://tvmate.icu:8080/live/g5AB11/525447/208896.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e67e8d73753702d75df4c1095003d3e01939718dc4ec8e79b5d228d2f88acf20 (m3u4u)",NFL 01:  Chicago Bears  vs  Miami Dolphins
-http://tvmate.icu:8080/live/g5AB11/525447/252010.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.ed1379dbad8fa68f28bf22764d2dd77cbec16984186ad8f2c5c6b417ee41b4d5 (m3u4u)",NFL 02: Denver Broncos  vs  New York Jets
-http://tvmate.icu:8080/live/g5AB11/525447/252011.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.27bf049d9c53f960dde1f982cbb52476d06c3b276e5f3650f5bc6059949ff05e (m3u4u)",NFL 03:
-http://tvmate.icu:8080/live/g5AB11/525447/252012.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.aecc51b6e96f88c666c161c39279f15b749191cb51831726e30738606b79088f (m3u4u)",NFL 04
-http://tvmate.icu:8080/live/g5AB11/525447/252013.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.86e50b4477778e3f70b6551b71e15d8f8a26d43921599941a57cf4f1e24e6d76 (m3u4u)",NFL 05:
-http://tvmate.icu:8080/live/g5AB11/525447/252014.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.a67f72913546d53c12a58c171629610a7c238e46ccfa3ce4347d4125c05d1bdd (m3u4u)",NFL 06:
-http://tvmate.icu:8080/live/g5AB11/525447/252015.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.878454c8b8f0803def89d5d7a7ebeea99ee2a10bd1d1722c956b31c542da08a1 (m3u4u)",NFL 07:
-http://tvmate.icu:8080/live/g5AB11/525447/252016.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.85e1073aaef615889008c706e1f293d102ed584756f533a095dfff6550424b43 (m3u4u)",NFL 08:
-http://tvmate.icu:8080/live/g5AB11/525447/252017.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e878c69b42d4d04bfc19c8cdeddff7c0767c348d361f612a7338a19e1e3a0661 (m3u4u)",NFL 09:
-http://tvmate.icu:8080/live/g5AB11/525447/252018.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.404fe484f84cfd97ed65014a1fd7a8a9be3cfcf2d6336507f3cfacdd9f1bc087 (m3u4u)",NFL 10:
-http://tvmate.icu:8080/live/g5AB11/525447/252019.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.3a826786f9c2f0380babc108082b68140b1ec2ec408c5fe1c145b718852718b5 (m3u4u)",NFL 11:
-http://tvmate.icu:8080/live/g5AB11/525447/252020.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.c7d508e72c61ad2d9f067ce671ddeebc8090731dc17e9cd9863ad7e09373cd6c (m3u4u)",NFL 12:
-http://tvmate.icu:8080/live/g5AB11/525447/252021.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e5e2c2565c6777db59f7cb3327a9799ced94dbbf212a84ad04aeeb36cd07c237 (m3u4u)",NFL 13:
-http://tvmate.icu:8080/live/g5AB11/525447/252022.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.b218991b728fb609e2e8cf8b4bb9c0fa600791bf07caba56998cec175cd276c9 (m3u4u)",NFL 14:
-http://tvmate.icu:8080/live/g5AB11/525447/253677.ts
-#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.2fc57c7e43f135840411c0375dbd13fa5a4fe4cf6b898ac6ebe05ec1f6c5e219 (m3u4u)",NFL 15:
-http://tvmate.icu:8080/live/g5AB11/525447/253678.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="KABC.us (m3u4u)",ABC LA (KABC)
-http://tvmate.icu:8080/live/g5AB11/525447/324431.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="WABC.us (m3u4u)",ABC NY (WABC)
-http://tvmate.icu:8080/live/g5AB11/525447/22990.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-id="ACC.Network.us2.us (src05)",ACC NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/9273.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58321_dark_360w_270h.png" tvg-id="BIG10HD.us (m3u4u)",BIG TEN NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/9828.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28711_dark_360w_270h.png" tvg-id="KCBSDT.us (m3u4u)",CBS LA (KCBS)
-http://tvmate.icu:8080/live/g5AB11/525447/324432.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28711_dark_360w_270h.png" tvg-id="WCBSDT.us (m3u4u)",CBS NY (WCBS)
-http://tvmate.icu:8080/live/g5AB11/525447/46754.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png" tvg-id="CBSSN.us (m3u4u)",CBS SPORTS NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/10454.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_white_360w_270h.png" tvg-id="ESPN.us (m3u4u)",ESPN
-http://tvmate.icu:8080/live/g5AB11/525447/14197.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_white_360w_270h.png" tvg-id="ESPN.us (m3u4u)",ESPN ALTERNATE
-http://tvmate.icu:8080/live/g5AB11/525447/9802.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12444_dark_360w_270h.png" tvg-id="ESPN2.us (m3u4u)",ESPN 2
-http://tvmate.icu:8080/live/g5AB11/525447/2210.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-id="SEC.Network.HD.us2.us (src05)",ESPN SEC NETWORK
-http://tvmate.icu:8080/live/g5AB11/525447/17608.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45654_light_360w_270h.png" tvg-id="ESPNU.us (m3u4u)",ESPNU
-http://tvmate.icu:8080/live/g5AB11/525447/10255.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16485_white_360w_270h.png" tvg-id="ESPNEWS.us (m3u4u)",ESPNEWS
-http://tvmate.icu:8080/live/g5AB11/525447/17707.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_white_360w_270h.png" tvg-id="KTTVDT.us (m3u4u)",FOX LA (KTTV)
-http://tvmate.icu:8080/live/g5AB11/525447/324433.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_white_360w_270h.png" tvg-id="WNYWDT.us (m3u4u)",FOX NY (WNYW)
-http://tvmate.icu:8080/live/g5AB11/525447/120750.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-id="FS1.Fox.Sports.1.HD.us2.us (src05)",FOX SPORTS 1
-http://tvmate.icu:8080/live/g5AB11/525447/1846.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="http://dtil.tmsimg.com/assets/s59305_ll_h15_aa.png?w=360&h=270" tvg-id="FS2.Fox.Sports.2.HD.us2.us (src05)",FOX SPORTS 2
-http://tvmate.icu:8080/live/g5AB11/525447/1847.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="KNBCDT.us (m3u4u)",NBC LA (KNBC)
-http://tvmate.icu:8080/live/g5AB11/525447/324434.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="WNBCDT.us (m3u4u)",NBC NY (WNBC)
-http://tvmate.icu:8080/live/g5AB11/525447/46687.ts
-#EXTINF:-1 group-title="NCAAF" tvg-logo="" tvg-id="",NCAAF 01 Mercer @ Montana State 9PM
-http://tvmate.icu:8080/live/g5AB11/525447/335587.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS VEVO MUSIC
-http://tvmate.icu:8080/live/g5AB11/525447/335299.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS VEVO HIP HOP
-http://tvmate.icu:8080/live/g5AB11/525447/335300.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS VEVO BEST HITS
-http://tvmate.icu:8080/live/g5AB11/525447/335301.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS THE CAROLER CHALLENGE
-http://tvmate.icu:8080/live/g5AB11/525447/335302.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS SUGAR RUSH
-http://tvmate.icu:8080/live/g5AB11/525447/335303.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS NAILED IT! HOLIDAY
-http://tvmate.icu:8080/live/g5AB11/525447/335304.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS HOLIDAY YULE LOG
-http://tvmate.icu:8080/live/g5AB11/525447/335305.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS HOLIDAY WARS
-http://tvmate.icu:8080/live/g5AB11/525447/335306.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS GREAT LIGHT FIGHT
-http://tvmate.icu:8080/live/g5AB11/525447/335307.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS MOVIES
-http://tvmate.icu:8080/live/g5AB11/525447/335308.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS COOKIE CHALLENGE
-http://tvmate.icu:8080/live/g5AB11/525447/335309.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",XMAS CARTOONS
-http://tvmate.icu:8080/live/g5AB11/525447/335310.ts
-#EXTINF:-1 group-title="Christmas" tvg-logo="" tvg-id="",US XMAS Christmas Plus
-http://tvmate.icu:8080/live/g5AB11/525447/335313.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",ADULT MILF TV
-http://tvmate.icu:8080/live/g5AB11/525447/335489.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: ALBA 1
-http://tvmate.icu:8080/live/g5AB11/525447/335490.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: ALBA 2
-http://tvmate.icu:8080/live/g5AB11/525447/335491.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: ALBA 3
-http://tvmate.icu:8080/live/g5AB11/525447/335492.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: ALBA 4
-http://tvmate.icu:8080/live/g5AB11/525447/335493.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Anal
-http://tvmate.icu:8080/live/g5AB11/525447/335494.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Asian
-http://tvmate.icu:8080/live/g5AB11/525447/335495.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Babes TV
-http://tvmate.icu:8080/live/g5AB11/525447/335496.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Babes TV RUSSIA
-http://tvmate.icu:8080/live/g5AB11/525447/335497.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Bang U
-http://tvmate.icu:8080/live/g5AB11/525447/335498.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Big Ass
-http://tvmate.icu:8080/live/g5AB11/525447/335499.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Big Dick
-http://tvmate.icu:8080/live/g5AB11/525447/335500.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Big Tits
-http://tvmate.icu:8080/live/g5AB11/525447/335501.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Blonde
-http://tvmate.icu:8080/live/g5AB11/525447/335502.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Blowjob
-http://tvmate.icu:8080/live/g5AB11/525447/335503.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: BRAZZERS
-http://tvmate.icu:8080/live/g5AB11/525447/335504.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Brunette
-http://tvmate.icu:8080/live/g5AB11/525447/335505.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Compilation
-http://tvmate.icu:8080/live/g5AB11/525447/335506.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Cuckold
-http://tvmate.icu:8080/live/g5AB11/525447/335507.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Evil Angel HD
-http://tvmate.icu:8080/live/g5AB11/525447/335508.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Exxxotica TV
-http://tvmate.icu:8080/live/g5AB11/525447/335509.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 1
-http://tvmate.icu:8080/live/g5AB11/525447/335510.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 2
-http://tvmate.icu:8080/live/g5AB11/525447/335511.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 3
-http://tvmate.icu:8080/live/g5AB11/525447/335512.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 4
-http://tvmate.icu:8080/live/g5AB11/525447/335513.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 5
-http://tvmate.icu:8080/live/g5AB11/525447/335514.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 6
-http://tvmate.icu:8080/live/g5AB11/525447/335515.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: FAP TV 7
-http://tvmate.icu:8080/live/g5AB11/525447/335516.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Fetish
-http://tvmate.icu:8080/live/g5AB11/525447/335517.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Gangbang
-http://tvmate.icu:8080/live/g5AB11/525447/335518.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Gay
-http://tvmate.icu:8080/live/g5AB11/525447/335519.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Hardcore
-http://tvmate.icu:8080/live/g5AB11/525447/335520.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: HUSTLER
-http://tvmate.icu:8080/live/g5AB11/525447/335521.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Hustler TV
-http://tvmate.icu:8080/live/g5AB11/525447/335522.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Interracial
-http://tvmate.icu:8080/live/g5AB11/525447/335523.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Latina
-http://tvmate.icu:8080/live/g5AB11/525447/335524.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Leo TV
-http://tvmate.icu:8080/live/g5AB11/525447/335525.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Lesbian
-http://tvmate.icu:8080/live/g5AB11/525447/335526.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Live Cams
-http://tvmate.icu:8080/live/g5AB11/525447/335527.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: MILF
-http://tvmate.icu:8080/live/g5AB11/525447/335528.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse After Midnight
-http://tvmate.icu:8080/live/g5AB11/525447/335529.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Black
-http://tvmate.icu:8080/live/g5AB11/525447/335530.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Gold
-http://tvmate.icu:8080/live/g5AB11/525447/335531.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Naughty Nights
-http://tvmate.icu:8080/live/g5AB11/525447/335532.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Passion
-http://tvmate.icu:8080/live/g5AB11/525447/335533.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse Reality TV
-http://tvmate.icu:8080/live/g5AB11/525447/335534.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Penthouse TV
-http://tvmate.icu:8080/live/g5AB11/525447/335535.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 1
-http://tvmate.icu:8080/live/g5AB11/525447/335536.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 2
-http://tvmate.icu:8080/live/g5AB11/525447/335537.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 3
-http://tvmate.icu:8080/live/g5AB11/525447/335538.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 4
-http://tvmate.icu:8080/live/g5AB11/525447/335539.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 5
-http://tvmate.icu:8080/live/g5AB11/525447/335540.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 6
-http://tvmate.icu:8080/live/g5AB11/525447/335541.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 7
-http://tvmate.icu:8080/live/g5AB11/525447/335542.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pink Erotic 8
-http://tvmate.icu:8080/live/g5AB11/525447/335543.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Pornstar
-http://tvmate.icu:8080/live/g5AB11/525447/335544.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: POV
-http://tvmate.icu:8080/live/g5AB11/525447/335545.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: PURE BABES
-http://tvmate.icu:8080/live/g5AB11/525447/335546.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Rough
-http://tvmate.icu:8080/live/g5AB11/525447/335547.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Russian
-http://tvmate.icu:8080/live/g5AB11/525447/335548.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Teen
-http://tvmate.icu:8080/live/g5AB11/525447/335549.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Threesome
-http://tvmate.icu:8080/live/g5AB11/525447/335550.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: VIVID RED
-http://tvmate.icu:8080/live/g5AB11/525447/335551.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: VIVID TOUCH
-http://tvmate.icu:8080/live/g5AB11/525447/335552.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: Vivid TV Europe
-http://tvmate.icu:8080/live/g5AB11/525447/335553.ts
-#EXTINF:-1 group-title="XXX" tvg-logo="" tvg-id="",XXX: VIXEN HD
-http://tvmate.icu:8080/live/g5AB11/525447/335554.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270" tvg-id="WBAY-DT.us_locals1.us (src05)",ABC (WBAY)
 http://tvmate.icu:8080/live/g5AB11/525447/135811.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="http://dtil.tmsimg.com/assets/s28708_ll_h15_ac.png?w=360&h=270" tvg-id="WEWS-DT.us_locals1.us (src05)",ABC (WEWS)
@@ -1807,9 +1691,7 @@ http://tvmate.icu:8080/live/g5AB11/525447/324594.ts
 http://tvmate.icu:8080/live/g5AB11/525447/324595.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="ABC (WTVD) Raleigh, NC HD.us (src09)",NC | RALEIGH | ABC (WTVD)
 http://tvmate.icu:8080/live/g5AB11/525447/324597.ts
-#EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="",NC | RALEIGH | FOX (WRAZ)
-http://tvmate.icu:8080/live/g5AB11/525447/324598.ts
-#EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="fox50wraz.us",NC | RALEIGH | FOX (WRAZ) (2)
+#EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="fox50wraz.us",NC | RALEIGH | FOX (WRAZ)
 http://tvmate.icu:8080/live/g5AB11/525447/324599.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="nbc5wral.us",NC | RALEIGH | NBC (WRAL)
 http://tvmate.icu:8080/live/g5AB11/525447/324600.ts
@@ -2069,12 +1951,8 @@ http://tvmate.icu:8080/live/g5AB11/525447/324715.ts
 http://tvmate.icu:8080/live/g5AB11/525447/324716.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (WRCB) Chattanooga, TN HD.us (src09)",TN | CHATTANOOGA | NBC (WRCB)
 http://tvmate.icu:8080/live/g5AB11/525447/324717.ts
-#EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="FOX (WZTV) Nashville, TN HD.us (src09)",TN | NASHVILLE | FOX (WZTV)
-http://tvmate.icu:8080/live/g5AB11/525447/324718.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (WSMV) Nashville, TN HD.us (src09)",TN | NASHVILLE | NBC (WSMV)
 http://tvmate.icu:8080/live/g5AB11/525447/324719.ts
-#EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (WSMV) Nashville, TN HD.us (src09)",TN | NASHVILLE | NBC (WSMV) (2)
-http://tvmate.icu:8080/live/g5AB11/525447/324720.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="",TN-VA | TRI-CITIES | NBC (WCYB)
 http://tvmate.icu:8080/live/g5AB11/525447/324721.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (KRBC) Abilene, TX HD.us (src09)",TX | ABILENE | NBC (KRBC)
@@ -2189,339 +2067,647 @@ http://tvmate.icu:8080/live/g5AB11/525447/324776.ts
 http://tvmate.icu:8080/live/g5AB11/525447/324777.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (WTMJ) Milwaukee, WI HD.us (src09)",WI | MILWAUKEE | NBC (WTMJ) (2)
 http://tvmate.icu:8080/live/g5AB11/525447/324778.ts
+#EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="",US FOX 46 (WJZY) Charlotte
+http://tvmate.icu:8080/live/g5AB11/525447/333459.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (WJFW) Wausau, WI HD.us (src09)",WI | WAUSAU | NBC (WJFW)
 http://tvmate.icu:8080/live/g5AB11/525447/324779.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="",WV | BLUEFIELD | NBC (WVVA)
 http://tvmate.icu:8080/live/g5AB11/525447/324780.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (WBOY) Clarksburg, WV HD.us (src09)",WV | CLARKSBURG | NBC (WBOY)
 http://tvmate.icu:8080/live/g5AB11/525447/324781.ts
-#EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="",US FOX 46 (WJZY) Charlotte
-http://tvmate.icu:8080/live/g5AB11/525447/333459.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (WSAZ) Huntington, WV HD.us (src09)",WV | HUNTINGTON | NBC (WSAZ)
 http://tvmate.icu:8080/live/g5AB11/525447/324782.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="NBC (WTAP) Parkersburg, WV HD.us (src09)",WV | PARKERSBURG | NBC (WTAP)
 http://tvmate.icu:8080/live/g5AB11/525447/324783.ts
 #EXTINF:-1 group-title="LOCALS" tvg-logo="" tvg-id="",WY | LANDER | NBC (KGWC)
 http://tvmate.icu:8080/live/g5AB11/525447/324784.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x172.png" tvg-id="AandECANADAHD.ca (src09)",A&E (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57264.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x172.png" tvg-id="AandECANADAHD.ca (src09)",A&E (CA)2
-http://tvmate.icu:8080/live/g5AB11/525447/57476.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1543.png" tvg-id="ABCSPARKHD.ca (src09)",ABC SPARK (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57375.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416300.png" tvg-id="AMCHD.ca (src09)",AMC (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57376.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16331_dark_360w_270h.png" tvg-id="Ap",ANIMAL PLANET (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57377.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416304.png" tvg-id="APTN.ca (src09)",APTN (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57320.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416329.png" tvg-id="BBCEARTHHD.ca (src09)",BBC EARTH (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/99621.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1548.png" tvg-id="BBCWORLDNEWS.ca (src09)",BBC WORLD NEWS (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/139752.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s20709_light_360w_270h.png" tvg-id="bnn.ca",BNN BLOOMBERG HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57358.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10057_dark_360w_270h.png" tvg-id="bravo.us",BRAVO (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57379.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cbcfredericton.ca",CBC  NEW BRUNSWICK / FREDERICTON NB (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/217655.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15939_white_360w_270h.png" tvg-id="cbccalgary.ca",CBC CALGARY HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57381.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cbccharlottetown.ca",CBC CHARLOTTETOWN HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57382.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10084_gray_360w_270h.png" tvg-id="cbcedmonton.ca",CBC EDMONTON (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57384.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14724_dark_360w_270h.png" tvg-id="cbchalifax.ca",CBC HALIFAX HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57385.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cbcmontreal.ca",CBC MONTREAL HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57387.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s122185_white_360w_270h.png" tvg-id="cbcnews.ca",CBC NEWS NETWORK (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57304.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10097_white_360w_270h.png" tvg-id="cbcottawa.ca",CBC OTTAWA (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57305.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10084_gray_360w_270h.png" tvg-id="cbctoronto.ca",CBC TORONTO (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57306.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10084_gray_360w_270h.png" tvg-id="cbcvancouver.ca",CBC VANCOUVER (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57391.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cbcwindsor.ca",CBC WINDSOR (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/86749.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10084_gray_360w_270h.png" tvg-id="cbcwinnipeg.ca",CBC WINNIPEG (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/100628.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10112_light_360w_270h.png" tvg-id="chch.ca",CHCH (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57393.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="24taas.ca",CHRGD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/75653.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="",CITY NEWS TORONTO ON (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/216100.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="citytvcalgary.ca",CITY TV CALGARY (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/75652.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1470.png" tvg-id="citytvtoronto.ca",CITY TV TORONTO (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57394.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="citytvvancouverqc.ca",CITY TV VANCOUVER (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57395.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="citytvwinnipeg.ca",CITY TV WINNIPEG (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/100631.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15072_gray_360w_270h.png" tvg-id="cmt.ca",CMT (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57258.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10142_gray_360w_270h.png" tvg-id="cnn.ca",CNN (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47213.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10142_gray_360w_270h.png" tvg-id="cnn.ca",CNN (CA)2
-http://tvmate.icu:8080/live/g5AB11/525447/57398.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s30156_white_360w_270h.png" tvg-id="24taas.ca",COOKING CHANNEL (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/107960.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cottagelife.ca",COTTAGE LIFE HD (B) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47217.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 FHD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47218.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57345.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 HD (CA)2
-http://tvmate.icu:8080/live/g5AB11/525447/57257.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 NEWS HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57357.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416392.png" tvg-id="cablepulse24.ca",CP24 NEWS HD (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57401.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cpacottawaen.ca",CPAC (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57402.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="cpacottawaen.ca",CPAC ENGLISH (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57352.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17608_gray_360w_270h.png" tvg-id="cpac.ca",CPAC HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57351.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416395.png" tvg-id="CRAVE1EAST.ca (src09)",CRAVE 1 (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57309.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416397.png" tvg-id="CRAVE2EASTHD.ca (src09)",CRAVE 2 (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57310.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416398.png" tvg-id="CRAVE3EASTHD.ca (src09)",CRAVE 3 (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57322.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416399.png" tvg-id="CRAVE4HD.ca (src09)",CRAVE 4 (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57311.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images-web.ug-be.cdn.united.cloud/2025/03/26/08/42/41/xl_crime_light.png" tvg-id="crimeinvestigation.ca",CRIME & INVESTIGATION (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57256.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1460.png" tvg-id="ctv2london.ca",CTV 2 LONDON HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/58546.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1460.png" tvg-id="ctv2london.ca",CTV 2 OTTAWA (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/332337.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1456.png" tvg-id="CTV2BARRIEHD.ca (src09)",CTV BARRIE ONTARIO HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57373.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10108_light_360w_270h.png" tvg-id="CFCN.ca (m3u4u)",CTV CALGARY (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57964.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="http://dtil.tmsimg.com/assets/s76863_ll_h15_ab.png?w=360&h=270" tvg-id="CTV.COMEDY.CHANNEL.ca2.ca (src05)",CTV COMEDY CHANNEL (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57408.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15176_dark_360w_270h.png" tvg-id="DRAMAS.ca (m3u4u)",CTV DRAMA CHANNEL (R) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57254.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1454.png" tvg-id="ctvedmonton.ca",CTV EDMONTON ALBERTA HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/58725.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1434.png" tvg-id="CTVHALIFAXHD.ca (src09)",CTV HALIFAX (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/188777.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvhalifax.ca",CTV HALIFAX NOVA SCOTIA HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57410.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="",CTV HALIFAX NOVA SCOTIA HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/188776.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvkitchener.ca",CTV KITCHENER (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/58557.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvlifechannel.ca",CTV LIFE (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/116506.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvmontreal.ca",CTV MONTREAL HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47234.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17615_gray_360w_270h.png" tvg-id="NEWSNET.ca (m3u4u)",CTV NEWS CHANNEL HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57350.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvottawa.ca",CTV OTTAWA (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47237.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvregina.ca",CTV REGINA SASKATCHEWAN HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/66381.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctv.saskatoon.ca",CTV SASKATOON SASKATCHEWAN HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/66382.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x1446.png" tvg-id="CTVSCIFIHD.ca (src09)",CTV SCI-FI (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57464.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvscifichannel.ca",CTV SCI-FI CHANNEL (B) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57253.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvsudbury.ca",CTV SUDBURY ONTARIO HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/100454.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvtimmins.ca",CTV TIMMINS ONTARIO HD (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/100455.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvtoronto.ca",CTV TORONTO HD (R) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47296.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10135_gray_360w_270h.png" tvg-id="ASN.ca (m3u4u)",CTV TWO ATLANTIC (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/79547.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvwinnipeg.ca",CTV WINNIPEG (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/100630.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctvvancouver.ca",CTV2 VANCOUVER (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57316.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="chekvancouverisland.ca",CTV2 VANCOUVER ISLAND (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/136612.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ctv2windsor.ca",CTV2 WINDSOR HD (B) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/77165.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416455.png" tvg-id="dejaview.ca",DEJAVIEW HD (B) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/122001.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416456.png" tvg-id="discoverychannel.ca",DISCOVERY CHANNEL (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57252.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24282_dark_360w_270h.png" tvg-id="discoveryscience.ca",DISCOVERY SCIENCE (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57418.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s167587_light_360w_270h.png" tvg-id="24taas.ca",DIY NETWORK FHD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47258.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="documentarychannel.ca",DOCUMENTARY HD (B) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/148610.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="eentertainment.ca",E! (R) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57422.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="eentertainment.ca",E! CANADA HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57249.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s167587_light_360w_270h.png" tvg-id="24taas.ca",FOOD NETWORK (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57247.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://watch.foxtel.com.au/app/imageHelper.php?id=542987:206:CHANNEL:IMAGE:png&w=400" tvg-id="foxnews.us",FOX NEWS (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47281.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416495.png" tvg-id="fx.ca",FX HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57268.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416496.png" tvg-id="fxx.ca",FXX (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57429.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416498.png" tvg-id="GameShowNetwork.ca (src09)",GAME SHOW NETWORK HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57430.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s83272_gray_360w_270h.png" tvg-id="ginxesportstvcanada.ca",GINX ESPORTS TV (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57431.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63639_dark_360w_270h.png" tvg-id="globalcalgary.ca",GLOBAL CALGARY (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/115349.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globaldurham.ca",GLOBAL DURHAM (CHEX-DT-2) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/100453.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globaledmonton.ca",GLOBAL EDMONTON (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/132271.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globaledmonton.ca",GLOBAL EDMONTON NEWS (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/58724.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s146047_dark_360w_270h.png" tvg-id="CAGNEHA.ca (m3u4u)",GLOBAL HALIFAX NEWS (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57434.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s17396_dark_360w_270h.png" tvg-id="",GLOBAL MARITIMES HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/171954.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globalmontreal.ca",GLOBAL MONTERIAL NEWS (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/136641.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globalmontreal.ca",GLOBAL MONTREAL HD (B) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/136640.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63639_dark_360w_270h.png" tvg-id="globalcalgary.ca",GLOBAL NEWS CALGARY (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/111067.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="global.kingston.on.ca",GLOBAL NEWS KINGSTON (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57432.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globalregina.ca",GLOBAL NEWS REGINA (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/66384.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416519.png" tvg-id="globalwinnipeg.ca",GLOBAL NEWS WINNIPEG (D) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/100629.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="",GLOBAL PETERBOROUGH NEWS (E) (2) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/137681.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="global.peterborough.on.ca",GLOBAL PETERBOROUGH NEWS (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/85269.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="globalsaskatoon.ca",GLOBAL SASKATOON (B) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/66383.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s44792_white_360w_270h.png" tvg-id="globaltoronto.ca",GLOBAL TORONTO (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57435.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416503.png" tvg-id="globalbc.ca",GLOBAL VANCOUVER (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57436.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002RFK5G.png_white_360w_270h.png" tvg-id="golfchannel.us",GOLF CHANNEL HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57362.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s98727_dark_360w_270h.png" tvg-id="history2.ca",H2 HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/210450.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="hbo.ca",HBO 1 (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57437.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416527.png" tvg-id="hbo2.ca",HBO 2 (R) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57438.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416528.png" tvg-id="hgtv.ca",HGTV (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57273.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s83593_gray_360w_270h.png" tvg-id="historychannel.ca",HISTORY (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47302.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s83593_gray_360w_270h.png" tvg-id="historychannel.ca",HISTORY (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57272.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10145_gray_360w_270h.png" tvg-id="hln.ca",HLN (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57441.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s82801_gray_360w_270h.png" tvg-id="hpitv.ca",HPITV EAST HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/173131.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="investigationdiscovery.ca",INVESTIGATION DISCOVERY HD (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57442.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10918_white_360w_270h.png" tvg-id="lifetimetv.ca",LIFETIME (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57271.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s82808_dark_360w_270h.png" tvg-id="a3cine.us",LIFETIME MOVIE NETWORK (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57444.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s128066_dark_360w_270h.png" tvg-id="lovenature.ca",LOVE NATURE HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47324.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416579.png" tvg-id="makeful.ca",MAKEFUL (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57270.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s27125_light_360w_270h.png" tvg-id="movietime.ca",MOVIETIME HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47331.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16300_white_360w_270h.png" tvg-id="msnbc.us",MSNBC (R) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47332.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s80924_dark_360w_270h.png" tvg-id="mtv.ca",MTV (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57446.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s80924_dark_360w_270h.png" tvg-id="mtv.ca",MTV HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57368.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="mtv2.ca",MTV2 (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57447.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002GNVHV.png_dark_360w_270h.png" tvg-id="muchmusic.ca",MUCH MUSIC (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/215268.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s66804_gray_360w_270h.png" tvg-id="natgeowild.ca",NATIONAL GEOGRAPHIC WILD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57280.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="natgeo.ca",NATIONAL GEOGRAPHICS (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57281.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45399_dark_360w_270h.png" tvg-id="nflnetworkcanada.ca",NFL NETWORK HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47346.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb3731.png" tvg-id="",NTD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/58023.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="ntvcjon.ca",NTV ST. JOHN`S (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57478.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s167587_light_360w_270h.png" tvg-id="24taas.ca",OLN (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57366.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10105_white_360w_270h.png" tvg-id="omni1.ca",OMNI1 HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57365.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/x579.png" tvg-id="oprahwinfreynetwork.ca",OWN (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57277.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="5.ca",PBS HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57276.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="peachtree.ca",PEACHTREE TV HD (R) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47362.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17416718.png" tvg-id="showcase.ca",SHOWCASE HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47366.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/18431505.png" tvg-id="silverscreenclassics.ca",SILVER SCREEN (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/107190.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s15181_gray_360w_270h.png" tvg-id="slice.ca",SLICE TV (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57274.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="smithsonian.ca",SMITHSONIAN CHANNEL (B) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47369.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="sportsnet360.ca",SPORTSNET 360 (HD) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57299.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="sportsneteast.ca",SPORTSNET EAST HD (F) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57298.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="sportsnetone.ca",SPORTSNET ONE (FHD) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57297.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="sportsnetone.ca",SPORTSNET ONE (HD) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47379.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18799_gray_360w_270h.png" tvg-id="sportsnetontario.ca",SPORTSNET ONTARIO (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57463.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18799_gray_360w_270h.png" tvg-id="sportsnetontario.ca",SPORTSNET ONTARIO HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57296.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s20725_light_360w_270h.png" tvg-id="2mmaroc.ca",SPORTSNET PACIFIC HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47387.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s61742_gray_360w_270h.png" tvg-id="sportsnetwest.ca",SPORTSNET WEST (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57300.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="todaysshoppingchoice.ca",THE SHOPPING CHANNEL (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57370.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/18431726.png" tvg-id="tlc.ca",TLC (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57290.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="travelescape.ca",TRAVEL ESCAPE (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/108136.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11182_light_360w_270h.png" tvg-id="tsn1.ca",TSN 1 (R) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47440.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18990_dark_360w_270h.png" tvg-id="tsn2.ca",TSN 2 HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47442.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90118_gray_360w_270h.png" tvg-id="tsn3.ca",TSN 3 HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/47444.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90122_dark_360w_270h.png" tvg-id="tsn4.ca",TSN 4 (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/66783.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90124_dark_360w_270h.png" tvg-id="tsn5.ca",TSN 5 (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57467.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="tvo.ca",TV ONTARIO HD (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57369.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11220_dark_360w_270h.png" tvg-id="vision.ca",VISION (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57468.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="wnetwork.ca",W NETWORK EAST (E) (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57284.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="" tvg-id="theweathernetwork.ca",WEATHER NETWORK TORONTO (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57470.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45324_light_360w_270h.png" tvg-id="wild.ca",WILD TV (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/100456.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s63234_white_360w_270h.png" tvg-id="wfn.world.fishing.network.ca",WORLD FISHING NETWORK (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57471.ts
-#EXTINF:-1 group-title="CANADA" tvg-logo="https://images.open-epg.com/17417013.png" tvg-id="yestv.ca",YES TV (CA)
-http://tvmate.icu:8080/live/g5AB11/525447/57472.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10120_white_360w_270h.png" tvg-id="5 Star MAX.us (src09)",CINEMAX 5STARMAX
+http://tvmate.icu:8080/live/g5AB11/525447/13381.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BC3L.png?w=360&h=270" tvg-id="ActionMAX.HD.us2.us (src05)",CINEMAX ACTIONMAX
+http://tvmate.icu:8080/live/g5AB11/525447/21013.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10120_white_360w_270h.png" tvg-id="MAX.us (m3u4u)",CINEMAX EAST
+http://tvmate.icu:8080/live/g5AB11/525447/13380.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://p.kindpng.com/picc/s/83-836958_more-max-hdtv-cinemax-hd-png-download.png" tvg-id="More MAX.us (src09)",CINEMAX MOREMAX
+http://tvmate.icu:8080/live/g5AB11/525447/17776.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10120_white_360w_270h.png" tvg-id="Outer MAX.us (src09)",CINEMAX OUTERMAX
+http://tvmate.icu:8080/live/g5AB11/525447/21012.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10240_gray_360w_270h.png" tvg-id="HBO.us (m3u4u)",HBO
+http://tvmate.icu:8080/live/g5AB11/525447/9264.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBSR.png?w=360&h=270" tvg-id="HBO2.HD.us2.us (src05)",HBO 2
+http://tvmate.icu:8080/live/g5AB11/525447/9816.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18429_white_360w_270h.png" tvg-id="HBOC.us (m3u4u)",HBO COMEDY
+http://tvmate.icu:8080/live/g5AB11/525447/17773.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s34879_white_360w_270h.png" tvg-id="HBO Family.us (src09)",HBO FAMILY
+http://tvmate.icu:8080/live/g5AB11/525447/17772.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBV6.png?w=360&h=270" tvg-id="HBO.Signature.HD.us2.us (src05)",HBO SIGNATURE
+http://tvmate.icu:8080/live/g5AB11/525447/9266.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG0029BBXT.png?w=360&h=270" tvg-id="HBO.Zone.HD.us2.us (src05)",HBO ZONE
+http://tvmate.icu:8080/live/g5AB11/525447/9265.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s33668_ll_h15_ae.png?w=360&h=270" tvg-id="HDNet.Movies.us2.us (src05)",HDNET MOVIES
+http://tvmate.icu:8080/live/g5AB11/525447/16265.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18480_white_360w_270h.png" tvg-id="LMN.us (m3u4u)",LIFETIME MOVIE NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/20863.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s65687_ll_h15_ag.png?w=360&h=270" tvg-id="MGM+.HD.us2.us (src05)",MGM+
+http://tvmate.icu:8080/live/g5AB11/525447/13214.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s68409_ll_h15_ad.png?w=360&h=270" tvg-id="MGM+.Drive-In.us2.us (src05)",MGM+ DRIVE IN
+http://tvmate.icu:8080/live/g5AB11/525447/14193.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s67929_ll_h15_ad.png?w=360&h=270" tvg-id="MGM+.Hits.HD.us2.us (src05)",MGM+ HITS
+http://tvmate.icu:8080/live/g5AB11/525447/12744.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s74073_ll_h15_ad.png?w=360&h=270" tvg-id="MGM+.Marquee.HD.us2.us (src05)",MGM+ MARQUEE
+http://tvmate.icu:8080/live/g5AB11/525447/12730.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s15295_ll_h15_ac.png?w=360&h=270" tvg-id="MoviePlex.HD.us2.us (src05)",MOVIEPLEX
+http://tvmate.icu:8080/live/g5AB11/525447/1829.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65791_dark_360w_270h.png" tvg-id="RETROHD.us (m3u4u)",RETROPLEX
+http://tvmate.icu:8080/live/g5AB11/525447/66379.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s21868_dark_360w_270h.png" tvg-id="PARSHOH.us (m3u4u)",SHOWTIME
+http://tvmate.icu:8080/live/g5AB11/525447/46214.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58533_dark_360w_270h.png" tvg-id="SHO2HD.us (m3u4u)",SHOWTIME 2
+http://tvmate.icu:8080/live/g5AB11/525447/13219.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18086_gray_360w_270h.png" tvg-id="SHOWX.us (m3u4u)",SHOWTIME EXTREME
+http://tvmate.icu:8080/live/g5AB11/525447/13220.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s25274_dark_360w_270h.png" tvg-id="FAMZ.us (m3u4u)",SHOWTIME FAMILY ZONE
+http://tvmate.icu:8080/live/g5AB11/525447/13481.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s25270_dark_360w_270h.png" tvg-id="NEXT.us (m3u4u)",SHOWTIME NEXT
+http://tvmate.icu:8080/live/g5AB11/525447/9316.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s25272_dark_360w_270h.png" tvg-id="WOMEN.us (m3u4u)",SHOWTIME WOMEN
+http://tvmate.icu:8080/live/g5AB11/525447/17778.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24031_light_360w_270h.png" tvg-id="SCINACT.uk (m3u4u)",SKY CINEMA ACTION
+http://tvmate.icu:8080/live/g5AB11/525447/35254.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24039_dark_360w_270h.png" tvg-id="SCINCOM.uk (m3u4u)",SKY CINEMA COMEDY
+http://tvmate.icu:8080/live/g5AB11/525447/35253.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s24032_light_360w_270h.png" tvg-id="SCINDRA.uk (m3u4u)",SKY CINEMA DRAMA
+http://tvmate.icu:8080/live/g5AB11/525447/35251.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1815.png" tvg-id="Sky.Greats.uk (src05)",SKY CINEMA GREATS
+http://tvmate.icu:8080/live/g5AB11/525447/35249.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/80/35/skychb1409.png" tvg-id="Sky.Premiere.uk (src05)",SKY CINEMA PREMIER
+http://tvmate.icu:8080/live/g5AB11/525447/35256.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://images.open-epg.com/x504.png" tvg-id="SkyCinemaSciFiandHorror.uk (src09)",SKY CINEMA SCIFI & HORROR FHD
+http://tvmate.icu:8080/live/g5AB11/525447/35248.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s56140_dark_360w_270h.png" tvg-id="SCINTHR.uk (m3u4u)",SKY CINEMA THRILLER
+http://tvmate.icu:8080/live/g5AB11/525447/35252.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s69091_light_360w_270h.png" tvg-id="SONY.us (m3u4u)",SONY MOVIES
+http://tvmate.icu:8080/live/g5AB11/525447/2214.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s34941_ll_h15_ac.png?w=360&h=270" tvg-id="Starz.HD.us2.us (src05)",STARZ
+http://tvmate.icu:8080/live/g5AB11/525447/9299.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s19634_gray_360w_270h.png" tvg-id="STZCI.us (m3u4u)",STARZ CINEMA
+http://tvmate.icu:8080/live/g5AB11/525447/17775.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s67236_dark_360w_270h.png" tvg-id="STRZCIH.us (m3u4u)",STARZ CINEMA (A)
+http://tvmate.icu:8080/live/g5AB11/525447/9301.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s57573_light_360w_270h.png" tvg-id="Starz Edge.us (src09)",STARZ EDGE
+http://tvmate.icu:8080/live/g5AB11/525447/16143.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14870_white_360w_270h.png" tvg-id="Starz Encore Black.us (src09)",STARZ ENCORE BLACK
+http://tvmate.icu:8080/live/g5AB11/525447/16141.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s14765_light_360w_270h.png" tvg-id="Starz Encore Westerns.us (src09)",STARZ ENCORE WESTERNS
+http://tvmate.icu:8080/live/g5AB11/525447/16263.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16833_white_360w_270h.png" tvg-id="STZIB.us (m3u4u)",STARZ IN BLACK
+http://tvmate.icu:8080/live/g5AB11/525447/17779.ts
+#EXTINF:-1 group-title="MOVIES" tvg-logo="http://dtil.tmsimg.com/assets/s12719_ll_h15_ac.png?w=360&h=270" tvg-id="Starz.(Pacific).us2.us (src05)",STARZ WEST
+http://tvmate.icu:8080/live/g5AB11/525447/21091.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45399_dark_360w_270h.png" tvg-id="NFLHD.us (m3u4u)",NFL NETWORK 1
+http://tvmate.icu:8080/live/g5AB11/525447/83724.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45399_dark_360w_270h.png" tvg-id="NFLHD.us (m3u4u)",NFL NETWORK 2
+http://tvmate.icu:8080/live/g5AB11/525447/159091.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45399_dark_360w_270h.png" tvg-id="NFLHD.us (m3u4u)",NFL NETWORK 3
+http://tvmate.icu:8080/live/g5AB11/525447/159117.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 1
+http://tvmate.icu:8080/live/g5AB11/525447/159118.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 2
+http://tvmate.icu:8080/live/g5AB11/525447/159119.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 3
+http://tvmate.icu:8080/live/g5AB11/525447/159120.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s65024_light_360w_270h.png" tvg-id="NFLNRZ.us (m3u4u)",NFL REDZONE 4
+http://tvmate.icu:8080/live/g5AB11/525447/208830.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.6f0c6d42291a849852401e4ae650f11035f768cf0130170771b879748be376da (m3u4u)",NFL 00: Seattle Seahawks  vs  Philadelphia Eagles
+http://tvmate.icu:8080/live/g5AB11/525447/208896.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.156da70fea9db38bbad2c9bf63453df86b543ec825c2b12b1623bff910138954 (m3u4u)",NFL 01: Seattle Seahawks  vs  Philadelphia Eagles
+http://tvmate.icu:8080/live/g5AB11/525447/252010.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.097ece1bf277490b916779a6390303cec115ad4b03f7579cab6b5e1462f973c3 (m3u4u)",NFL 02: Chicago Bears  vs  Buffalo Bills
+http://tvmate.icu:8080/live/g5AB11/525447/252011.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.13d724296d3a26beef2fb16e90b378a72626a3595417ff6cd4e8f9b7bb57a1cc (m3u4u)",NFL 03: Chicago Bears  vs  Buffalo Bills
+http://tvmate.icu:8080/live/g5AB11/525447/252012.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.aecc51b6e96f88c666c161c39279f15b749191cb51831726e30738606b79088f (m3u4u)",NFL 04
+http://tvmate.icu:8080/live/g5AB11/525447/252013.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.86e50b4477778e3f70b6551b71e15d8f8a26d43921599941a57cf4f1e24e6d76 (m3u4u)",NFL 05:
+http://tvmate.icu:8080/live/g5AB11/525447/252014.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.a67f72913546d53c12a58c171629610a7c238e46ccfa3ce4347d4125c05d1bdd (m3u4u)",NFL 06:
+http://tvmate.icu:8080/live/g5AB11/525447/252015.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.878454c8b8f0803def89d5d7a7ebeea99ee2a10bd1d1722c956b31c542da08a1 (m3u4u)",NFL 07:
+http://tvmate.icu:8080/live/g5AB11/525447/252016.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.85e1073aaef615889008c706e1f293d102ed584756f533a095dfff6550424b43 (m3u4u)",NFL 08:
+http://tvmate.icu:8080/live/g5AB11/525447/252017.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e878c69b42d4d04bfc19c8cdeddff7c0767c348d361f612a7338a19e1e3a0661 (m3u4u)",NFL 09:
+http://tvmate.icu:8080/live/g5AB11/525447/252018.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.404fe484f84cfd97ed65014a1fd7a8a9be3cfcf2d6336507f3cfacdd9f1bc087 (m3u4u)",NFL 10:
+http://tvmate.icu:8080/live/g5AB11/525447/252019.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.3a826786f9c2f0380babc108082b68140b1ec2ec408c5fe1c145b718852718b5 (m3u4u)",NFL 11:
+http://tvmate.icu:8080/live/g5AB11/525447/252020.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.c7d508e72c61ad2d9f067ce671ddeebc8090731dc17e9cd9863ad7e09373cd6c (m3u4u)",NFL 12:
+http://tvmate.icu:8080/live/g5AB11/525447/252021.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.e5e2c2565c6777db59f7cb3327a9799ced94dbbf212a84ad04aeeb36cd07c237 (m3u4u)",NFL 13:
+http://tvmate.icu:8080/live/g5AB11/525447/252022.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.b218991b728fb609e2e8cf8b4bb9c0fa600791bf07caba56998cec175cd276c9 (m3u4u)",NFL 14:
+http://tvmate.icu:8080/live/g5AB11/525447/253677.ts
+#EXTINF:-1 group-title="NFL" tvg-logo="https://images.open-epg.com/17946409.png" tvg-id="dummy.nfl.2fc57c7e43f135840411c0375dbd13fa5a4fe4cf6b898ac6ebe05ec1f6c5e219 (m3u4u)",NFL 15:
+http://tvmate.icu:8080/live/g5AB11/525447/253678.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="KABC.us (m3u4u)",ABC LA (KABC)
+http://tvmate.icu:8080/live/g5AB11/525447/120865.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="WABC.us (m3u4u)",ABC NY (WABC)
+http://tvmate.icu:8080/live/g5AB11/525447/22990.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-id="ACC.Network.us2.us (src05)",ACC NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/9273.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58321_dark_360w_270h.png" tvg-id="BIG10HD.us (m3u4u)",BIG TEN NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/9828.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28711_dark_360w_270h.png" tvg-id="KCBSDT.us (m3u4u)",CBS LA (KCBS)
+http://tvmate.icu:8080/live/g5AB11/525447/324432.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28711_dark_360w_270h.png" tvg-id="WCBSDT.us (m3u4u)",CBS NY (WCBS)
+http://tvmate.icu:8080/live/g5AB11/525447/46754.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png" tvg-id="CBSSN.us (m3u4u)",CBS SPORTS NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/10454.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_white_360w_270h.png" tvg-id="ESPN.us (m3u4u)",ESPN
+http://tvmate.icu:8080/live/g5AB11/525447/14197.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_white_360w_270h.png" tvg-id="ESPN.us (m3u4u)",ESPN ALTERNATE
+http://tvmate.icu:8080/live/g5AB11/525447/9802.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12444_dark_360w_270h.png" tvg-id="ESPN2.us (m3u4u)",ESPN 2
+http://tvmate.icu:8080/live/g5AB11/525447/2210.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-id="SEC.Network.HD.us2.us (src05)",ESPN SEC NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/17608.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45654_light_360w_270h.png" tvg-id="ESPNU.us (m3u4u)",ESPNU
+http://tvmate.icu:8080/live/g5AB11/525447/10255.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16485_white_360w_270h.png" tvg-id="ESPNEWS.us (m3u4u)",ESPNEWS
+http://tvmate.icu:8080/live/g5AB11/525447/17707.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s161567_ll_h15_aa.png?w=360&h=270" tvg-id="ESPN8.The.Ocho.us2.us (src05)",ESPN8: THE OCHO
+http://tvmate.icu:8080/live/g5AB11/525447/329471.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s152131_dark_360w_270h.png" tvg-id="F1TV.us (m3u4u)",F1 CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/317107.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s103679_h15_ab.png" tvg-id="FanDuel.TV.us (src05)",FANDUEL TV
+http://tvmate.icu:8080/live/g5AB11/525447/10259.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_white_360w_270h.png" tvg-id="KTTVDT.us (m3u4u)",FOX LA (KTTV)
+http://tvmate.icu:8080/live/g5AB11/525447/324433.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_white_360w_270h.png" tvg-id="WNYWDT.us (m3u4u)",FOX NY (WNYW)
+http://tvmate.icu:8080/live/g5AB11/525447/120750.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-id="FS1.Fox.Sports.1.HD.us2.us (src05)",FOX SPORTS 1
+http://tvmate.icu:8080/live/g5AB11/525447/1846.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s59305_ll_h15_aa.png?w=360&h=270" tvg-id="FS2.Fox.Sports.2.HD.us2.us (src05)",FOX SPORTS 2
+http://tvmate.icu:8080/live/g5AB11/525447/1847.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002RFQBE.png_light_360w_270h.png" tvg-id="GOLFHD.us (m3u4u)",GOLF CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/9806.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s128535_light_360w_270h.png" tvg-id="HBCUGO.us (m3u4u)",HBCU GO
+http://tvmate.icu:8080/live/g5AB11/525447/209775.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s113768_white_360w_270h.png" tvg-id="MSNNF.us (m3u4u)",MARQUEE SPORTS NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/13379.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002QC9BG.png_gray_360w_270h.png" tvg-id="MASNHD.us (m3u4u)",MASN
+http://tvmate.icu:8080/live/g5AB11/525447/65697.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10979_gray_360w_270h.png" tvg-id="MSGN.us (m3u4u)",MSG
+http://tvmate.icu:8080/live/g5AB11/525447/21090.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s11105_h15_ac.png" tvg-id="MSG.Plus.us2.us (src05)",MSG PLUS
+http://tvmate.icu:8080/live/g5AB11/525447/9276.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s70283_gray_360w_270h.png" tvg-id="MSG2HD.us (m3u4u)",MSG2
+http://tvmate.icu:8080/live/g5AB11/525447/21089.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="KNBCDT.us (m3u4u)",NBC LA (KNBC)
+http://tvmate.icu:8080/live/g5AB11/525447/324434.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="WNBCDT.us (m3u4u)",NBC NY (WNBC)
+http://tvmate.icu:8080/live/g5AB11/525447/46687.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11109_dark_360w_270h.png" tvg-id="NBCSBA.us (m3u4u)",NBC SPORTS BAY AREA
+http://tvmate.icu:8080/live/g5AB11/525447/9900.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s49198_dark_360w_270h.png" tvg-id="NBC Sports Boston HD.us (src09)",NBC SPORTS BOSTON
+http://tvmate.icu:8080/live/g5AB11/525447/20939.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45540_light_360w_270h.png" tvg-id="NBSCAHD.us (m3u4u)",NBC SPORTS CALIFORNIA (A)
+http://tvmate.icu:8080/live/g5AB11/525447/20940.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002H5DYN.png_dark_360w_270h.png" tvg-id="NBCSN.us (m3u4u)",NBC SPORTS NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/20926.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s114140_h15_ac.png" tvg-id="NBC.Sports.Now.us2.us (src05)",NBC SPORTS NOW
+http://tvmate.icu:8080/live/g5AB11/525447/46725.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s32571_dark_360w_270h.png" tvg-id="NSPAHD2.us (m3u4u)",NBC SPORTS PHILLY
+http://tvmate.icu:8080/live/g5AB11/525447/20943.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fb/NBC_Sports_Washington.png" tvg-id="",NBC SPORTS WASHINGTON
+http://tvmate.icu:8080/live/g5AB11/525447/20944.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s63516_h15_ab.png" tvg-id="NESN+.New.England.Sports.Network.Plus.us2.us (src05)",NESN PLUS
+http://tvmate.icu:8080/live/g5AB11/525447/161451.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/18431403.png" tvg-id="onesoccer.ca",ONE SOCCER
+http://tvmate.icu:8080/live/g5AB11/525447/135810.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s123995_white_360w_270h.png" tvg-id="REDBL.us (m3u4u)",RED BULL TV
+http://tvmate.icu:8080/live/g5AB11/525447/317110.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s61090_ll_h15_aa.png?w=360&h=270" tvg-id="ROOT.Sports.Northwest.HD.us2.us (src05)",ROOT SPORTS NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/85232.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s107319_gray_360w_270h.png" tvg-id="sky.sports.arena.uk",SKY SPORTS ARENA
+http://tvmate.icu:8080/live/g5AB11/525447/35238.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/x470.png" tvg-id="SkySportsCricket.uk (src09)",SKY SPORTS CRICKET
+http://tvmate.icu:8080/live/g5AB11/525447/45940.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s117233_white_360w_270h.png" tvg-id="SkySpF1.uk (src01)",SKY SPORTS F1
+http://tvmate.icu:8080/live/g5AB11/525447/35244.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/x472.png" tvg-id="SkySportsGolf.uk (src09)",SKY SPORTS GOLF
+http://tvmate.icu:8080/live/g5AB11/525447/35240.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/x468.png" tvg-id="SkySportsMainEvent.uk (src09)",SKY SPORTS MAIN EVENT
+http://tvmate.icu:8080/live/g5AB11/525447/35243.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG0027JYG2.png_dark_360w_270h.png" tvg-id="SSPONE.uk (m3u4u)",SKY SPORTS NEWS
+http://tvmate.icu:8080/live/g5AB11/525447/35241.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/x481.png" tvg-id="SkySportsRacing.uk (src09)",SKY SPORTS RACING
+http://tvmate.icu:8080/live/g5AB11/525447/76842.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s87024_ll_h15_aa.png?w=360&h=270" tvg-id="Spectrum.SportsNet.LA.Dodgers.HD.us2.us (src05)",SPECTRUM SPORTSNET LA DODGERS
+http://tvmate.icu:8080/live/g5AB11/525447/31636.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s77376_ll_h15_ab.png?w=360&h=270" tvg-id="Spectrum.SportsNet.Lakers.HD.us2.us (src05)",SPECTRUM SPORTSNET LAKERS
+http://tvmate.icu:8080/live/g5AB11/525447/20946.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s20203_dark_360w_270h.png" tvg-id="SN360.ca (m3u4u)",SPORTSNET 360
+http://tvmate.icu:8080/live/g5AB11/525447/2219.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s70394_dark_360w_270h.png" tvg-id="RSEHBO.ca (m3u4u)",SPORTSNET EAST
+http://tvmate.icu:8080/live/g5AB11/525447/41836.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s50038_ll_h9_aa.png?w=360&h=270" tvg-id="SNY.SportsNet.New.York.HD.us2.us (src05)",SPORTSNET NEW YORK (SNY)
+http://tvmate.icu:8080/live/g5AB11/525447/20938.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s68858_ll_h15_aa.png?w=360&h=270" tvg-id="Sportsnet.One.ca2.ca (src05)",SPORTSNET ONE
+http://tvmate.icu:8080/live/g5AB11/525447/10247.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18799_gray_360w_270h.png" tvg-id="Sportsnet (Ontario) HD.us (src09)",SPORTSNET ONTARIO
+http://tvmate.icu:8080/live/g5AB11/525447/11649.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18801_gray_360w_270h.png" tvg-id="SNP.ca (m3u4u)",SPORTSNET PACIFIC
+http://tvmate.icu:8080/live/g5AB11/525447/9860.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s26028_white_360w_270h.png" tvg-id="SNPT.us (m3u4u)",SPORTSNET PITTSBURGH
+http://tvmate.icu:8080/live/g5AB11/525447/108178.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18801_gray_360w_270h.png" tvg-id="SNP.ca (m3u4u)",SPORTSNET WEST
+http://tvmate.icu:8080/live/g5AB11/525447/20975.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s57735_light_360w_270h.png" tvg-id="SNWL.ca (m3u4u)",SPORTSNET WORLD
+http://tvmate.icu:8080/live/g5AB11/525447/75675.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/GNLZZGG002ES74W.png_light_360w_270h.png" tvg-id="TENNIS.us (m3u4u)",TENNIS CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/20184.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11182_light_360w_270h.png" tvg-id="TSN1.ca",TSN 1
+http://tvmate.icu:8080/live/g5AB11/525447/57292.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s18990_dark_360w_270h.png" tvg-id="TSN2.ca",TSN 2
+http://tvmate.icu:8080/live/g5AB11/525447/16129.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90119_light_360w_270h.png" tvg-id="TSN3HD.ca",TSN 3
+http://tvmate.icu:8080/live/g5AB11/525447/10389.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90122_dark_360w_270h.png" tvg-id="TSN4.ca",TSN 4
+http://tvmate.icu:8080/live/g5AB11/525447/16130.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s90124_dark_360w_270h.png" tvg-id="TSN5.ca (m3u4u)",TSN 5
+http://tvmate.icu:8080/live/g5AB11/525447/16131.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://images.open-epg.com/17417008.png" tvg-id="WILLOW.ca (src09)",WILLOW CRICKET
+http://tvmate.icu:8080/live/g5AB11/525447/58847.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="https://seeklogo.com/images/W/wwe-logo-71A46059D8-seeklogo.com.png" tvg-id="WWE.Network.us2.us (src05)",WRESTLEMANIA 24/7
+http://tvmate.icu:8080/live/g5AB11/525447/11645.ts
+#EXTINF:-1 group-title="SPORTS" tvg-logo="http://dtil.tmsimg.com/assets/s30017_ll_h15_aa.png?w=360&h=270" tvg-id="Yes.Network.us2.us (src05)",YES NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/57972.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10035_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="AETV.us (m3u4u)",A&E
+http://tvmate.icu:8080/live/g5AB11/525447/59056.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10035_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="AETV.us (m3u4u)",A&E (A)
+http://tvmate.icu:8080/live/g5AB11/525447/2201.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/American_Broadcasting_Company_Logo.svg/479px-American_Broadcasting_Company_Logo.svg.png" tvg-id="",ABC
+http://tvmate.icu:8080/live/g5AB11/525447/22990.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/17946000.png" tvg-id="adultswim.us",ADULT SWIM (R)
+http://tvmate.icu:8080/live/g5AB11/525447/11644.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s100650_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="ALJZHD.us (m3u4u)",AL JAZEERA
+http://tvmate.icu:8080/live/g5AB11/525447/160711.ts
+#EXTINF:-1 group-title="USA" tvg-logo="http://dtil.tmsimg.com/assets/s44263_ll_h15_ab.png?w=360&h=270" tvg-id="Altitude.Sports.us2.us (src05)",ALTITUDE SPORTS HD
+http://tvmate.icu:8080/live/g5AB11/525447/79545.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10021_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="amc.us",AMC
+http://tvmate.icu:8080/live/g5AB11/525447/18925.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s114759_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="amcplus.us",AMC THRILLERS
+http://tvmate.icu:8080/live/g5AB11/525447/66243.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411701.png" tvg-id="americanheroeschannel.us",AMERICAN HEROES CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/10456.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411702.png" tvg-id="animalplanet.us",ANIMAL PLANET
+http://tvmate.icu:8080/live/g5AB11/525447/17870.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411703.png" tvg-id="antennatv.us",ANTENNA TV
+http://tvmate.icu:8080/live/g5AB11/525447/20180.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s97409_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="aspiretv.us",ASPIRE (A)
+http://tvmate.icu:8080/live/g5AB11/525447/21927.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="awe.us",AWE
+http://tvmate.icu:8080/live/g5AB11/525447/326194.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s28506_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="axstv.us",AXS TV
+http://tvmate.icu:8080/live/g5AB11/525447/48324.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/x262.png" tvg-id="babyfirst.us",BABY FIRST HD
+http://tvmate.icu:8080/live/g5AB11/525447/58765.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG003NJBYN.png_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="BBCA.us (m3u4u)",BBC AMERICA
+http://tvmate.icu:8080/live/g5AB11/525447/20194.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411713.png" tvg-id="bether.us",BET (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/13702.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411712.png" tvg-id="betgospel.us",BET GOSPEL
+http://tvmate.icu:8080/live/g5AB11/525447/66080.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411713.png" tvg-id="bether.us",BET HER
+http://tvmate.icu:8080/live/g5AB11/525447/137790.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18718_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="betsoul.us",BET SOUL
+http://tvmate.icu:8080/live/g5AB11/525447/21844.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="",BLACK NEWS CHANNEL (A)
+http://tvmate.icu:8080/live/g5AB11/525447/176811.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411718.png" tvg-id="bloombergtv.us",BLOOMBERG
+http://tvmate.icu:8080/live/g5AB11/525447/15158.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411720.png" tvg-id="bouncetv.us",BOUNCE XL
+http://tvmate.icu:8080/live/g5AB11/525447/48323.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10057_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="bravo.us",BRAVO (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/20859.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s93430_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="buzzertv.us",BUZZR (STV)
+http://tvmate.icu:8080/live/g5AB11/525447/21896.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411725.png" tvg-id="cartoonnetwork.us",CARTOON NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/46708.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="",CBS NEWS
+http://tvmate.icu:8080/live/g5AB11/525447/21259.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s109977_white_360w_270h.png?v=b413205d8c868193274e" tvg-id="cbnnews.us",CBSN NEW YORK (D)
+http://tvmate.icu:8080/live/g5AB11/525447/46754.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s102148_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="charge.us",CHARGE!
+http://tvmate.icu:8080/live/g5AB11/525447/79594.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10138_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="CMTV.us (m3u4u)",CMT
+http://tvmate.icu:8080/live/g5AB11/525447/46706.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10138_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="CMTV.us (m3u4u)",CMT HD
+http://tvmate.icu:8080/live/g5AB11/525447/10476.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002NF468.png_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="cnbc.us",CNBC
+http://tvmate.icu:8080/live/g5AB11/525447/9815.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002NF46H.png_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="cnbcworld.us",CNBC WORLD
+http://tvmate.icu:8080/live/g5AB11/525447/20860.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10142_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="cnn.us",CNN
+http://tvmate.icu:8080/live/g5AB11/525447/1817.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10142_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="cnn.us",CNN (2)
+http://tvmate.icu:8080/live/g5AB11/525447/104884.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411739.png" tvg-id="comedycentral.us",COMEDY CENTRAL (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/7466.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s97051_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="comet.us",COMET
+http://tvmate.icu:8080/live/g5AB11/525447/125831.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s97051_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="comet.us",COMET (S)
+http://tvmate.icu:8080/live/g5AB11/525447/66244.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411742.png" tvg-id="cookingchannel.us",COOKING CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/9229.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s111043_white_360w_270h.png?v=b413205d8c868193274e" tvg-id="COURTST.us (m3u4u)",COURT TV
+http://tvmate.icu:8080/live/g5AB11/525447/21092.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/Cozi_TV_logo.png" tvg-id="cozinetwork.us",COZI
+http://tvmate.icu:8080/live/g5AB11/525447/11868.ts
+#EXTINF:-1 group-title="USA" tvg-logo="http://dtil.tmsimg.com/assets/s10161_ll_h15_ad.png?w=360&h=270" tvg-id="CSPAN.us2.us (src05)",CSPAN FHD
+http://tvmate.icu:8080/live/g5AB11/525447/136589.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://decades.com/images/logo_tagline.png" tvg-id="decadeswvah.us",DECADES
+http://tvmate.icu:8080/live/g5AB11/525447/20189.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16617_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="destinationamerica.us",DESTINATION AMERICA (A)
+http://tvmate.icu:8080/live/g5AB11/525447/14222.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411755.png" tvg-id="discoverychannel.us",DISCOVERY CHANNEL (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/46720.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411755.png" tvg-id="discoverychannel.us",DISCOVERY CHANNEL EAST
+http://tvmate.icu:8080/live/g5AB11/525447/9811.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411756.png" tvg-id="discoveryfamily.us",DISCOVERY FAMILY
+http://tvmate.icu:8080/live/g5AB11/525447/10538.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s120450_gray_360w_270h.png?v=4a824018b9bc0004f6b8" tvg-id="discoverylife.us",DISCOVERY LIFE HD
+http://tvmate.icu:8080/live/g5AB11/525447/9861.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s24282_dark_360w_270h.png?v=b413205d8c868193274e" tvg-id="discoveryscience.us",DISCOVERY SCIENCE
+http://tvmate.icu:8080/live/g5AB11/525447/20866.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="discoveryvelocity.us",DISCOVERY VELOCITY HD
+http://tvmate.icu:8080/live/g5AB11/525447/46212.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s82446_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="dogtv.us",DOG WHISPERER
+http://tvmate.icu:8080/live/g5AB11/525447/53539.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10989_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="E.us (m3u4u)",E! ENTERTAINMENT TELEVISION EAST
+http://tvmate.icu:8080/live/g5AB11/525447/11651.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s73413_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="fetv.us",FAMILY ENTERTAINMENT TELEVISION
+http://tvmate.icu:8080/live/g5AB11/525447/172481.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411787.png" tvg-id="foodnetwork.us",FOOD NETWORK HD
+http://tvmate.icu:8080/live/g5AB11/525447/7323.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411788.png" tvg-id="foxbusiness.us",FOX BUSINESS NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/17639.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411790.png" tvg-id="foxnews.us",FOX NEWS
+http://tvmate.icu:8080/live/g5AB11/525447/1818.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411790.png" tvg-id="foxnews.us",FOX NEWS (2)
+http://tvmate.icu:8080/live/g5AB11/525447/135794.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411792.png" tvg-id="foxsports1.us",FOX SPORTS 1
+http://tvmate.icu:8080/live/g5AB11/525447/46792.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://www.vhv.rs/dpng/d/553-5538230_freeform-freeform-logo-png-transparent-png.png" tvg-id="freeform.us",FREEFORM EAST
+http://tvmate.icu:8080/live/g5AB11/525447/13370.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s14929_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="FUSE.us (m3u4u)",FUSE
+http://tvmate.icu:8080/live/g5AB11/525447/46701.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s14321_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="fx.us",FX EAST
+http://tvmate.icu:8080/live/g5AB11/525447/46690.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s14988_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="fxm.us",FXM
+http://tvmate.icu:8080/live/g5AB11/525447/10260.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s17927_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="fxx.us",FXX (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/46699.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s20049_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="fyi.us",FYI
+http://tvmate.icu:8080/live/g5AB11/525447/9240.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="gacliving.us",GAC FAMILY
+http://tvmate.icu:8080/live/g5AB11/525447/104877.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="gacliving.us",GAC LIVING (S)
+http://tvmate.icu:8080/live/g5AB11/525447/75654.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/52729.png" tvg-id="gameshownetwork.us",GAME SHOW NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/120633.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logodix.com/logo/1826254.png" tvg-id="gettv.us",GETTV
+http://tvmate.icu:8080/live/g5AB11/525447/18366.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/14582769.png" tvg-id="golfchannel.us",GOLF CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/46728.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411801.png" tvg-id="gacfamily.us",GREAT AMERICAN COUNTRY
+http://tvmate.icu:8080/live/g5AB11/525447/17640.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002FEPV8.png_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="grit.us",GRIT TV
+http://tvmate.icu:8080/live/g5AB11/525447/20861.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11221_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="HALL.us (m3u4u)",HALLMARK CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/46719.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411809.png" tvg-id="hallmarkfamily.us",HALLMARK FAMILY
+http://tvmate.icu:8080/live/g5AB11/525447/9307.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/45269.png" tvg-id="hallmarkmoviesmysteries.us",HALLMARK MOVIES & MYSTERIES
+http://tvmate.icu:8080/live/g5AB11/525447/10289.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10240_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="hbo.us",HBO EAST HD
+http://tvmate.icu:8080/live/g5AB11/525447/46713.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="heroesandiconstv.us",HEROES & ICONS (LOS ANGELES)
+http://tvmate.icu:8080/live/g5AB11/525447/66087.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s14902_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="hgtv.us",HGTV (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/46717.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s14771_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="HISTORY.us (m3u4u)",HISTORY
+http://tvmate.icu:8080/live/g5AB11/525447/46724.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://i.pinimg.com/originals/f0/f5/85/f0f5853626e544b66b851b80af88ef9a.png" tvg-id="historychannel.us",HISTORY CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/15017.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10145_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="hln.us",HLN
+http://tvmate.icu:8080/live/g5AB11/525447/17748.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411829.png" tvg-id="investigationdiscovery.us",ID INVESTIGATION DISCOVERY
+http://tvmate.icu:8080/live/g5AB11/525447/46810.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s14873_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="IFC.us (m3u4u)",IFC
+http://tvmate.icu:8080/live/g5AB11/525447/9272.ts
+#EXTINF:-1 group-title="USA" tvg-logo="http://dtil.tmsimg.com/assets/s71798_ll_h15_ab.png?w=360&h=270" tvg-id="Impact.Network.us2.us (src05)",IMPACT NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/333645.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/47599.png" tvg-id="",INFOWARS
+http://tvmate.icu:8080/live/g5AB11/525447/78578.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11066_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="insp.us",INSP
+http://tvmate.icu:8080/live/g5AB11/525447/16262.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s122912_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="IONSTR.us (m3u4u)",ION
+http://tvmate.icu:8080/live/g5AB11/525447/9297.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002NRDWK.png_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="lafftv.us",LAFF (KNVA)
+http://tvmate.icu:8080/live/g5AB11/525447/17777.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/51646.png" tvg-id="galavision.us",LATIN GALAVISION
+http://tvmate.icu:8080/live/g5AB11/525447/58770.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/54263.png" tvg-id="univisiontlnovelas.us",LATIN UNIVISION
+http://tvmate.icu:8080/live/g5AB11/525447/108248.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411837.png" tvg-id="lawandcrime.us",LAW & CRIME
+http://tvmate.icu:8080/live/g5AB11/525447/328196.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10918_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="LIFE.us (m3u4u)",LIFETIME
+http://tvmate.icu:8080/live/g5AB11/525447/46714.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10918_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="lifetimenetwork.us",LIFETIME (2)
+http://tvmate.icu:8080/live/g5AB11/525447/9275.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10918_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="lifetimenetwork.us",LIFETIME MOVIE
+http://tvmate.icu:8080/live/g5AB11/525447/2208.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s46762_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="logo.us",LOGO TV
+http://tvmate.icu:8080/live/g5AB11/525447/20862.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411842.png" tvg-id="magnolianetwork.us",MAGNOLIA NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/10503.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411844.png" tvg-id="metv.us",METV NETWORK EAST
+http://tvmate.icu:8080/live/g5AB11/525447/16149.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411852.png" tvg-id="militaryhistory.us",MILITARY HISTORY
+http://tvmate.icu:8080/live/g5AB11/525447/134832.ts
+#EXTINF:-1 group-title="USA" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002RMTEH.png?w=360&h=270" tvg-id="motortrend.us",MOTORTREND (A)
+http://tvmate.icu:8080/live/g5AB11/525447/10399.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16300_white_360w_270h.png" tvg-id="msnbc.us",MSNBC
+http://tvmate.icu:8080/live/g5AB11/525447/21376.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16300_white_360w_270h.png" tvg-id="msnbc.us",MSNBC (2)
+http://tvmate.icu:8080/live/g5AB11/525447/9296.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10986_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="mtv.us",MTV
+http://tvmate.icu:8080/live/g5AB11/525447/9818.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16361_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="mtv2.us",MTV2
+http://tvmate.icu:8080/live/g5AB11/525447/9308.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://i.pinimg.com/originals/b7/4f/75/b74f758bf9eadb051be71f7a9deb6e8c.png" tvg-id="natgeowild.us",NAT GEO WILD EAST (A)
+http://tvmate.icu:8080/live/g5AB11/525447/11664.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411869.png" tvg-id="natgeo.us",NATIONAL GEOGRAPHIC
+http://tvmate.icu:8080/live/g5AB11/525447/46722.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411869.png" tvg-id="natgeo.us",NATIONAL GEOGRAPHIC (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/9277.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002NF468.png_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="cnbc.us",NBC
+http://tvmate.icu:8080/live/g5AB11/525447/46687.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/8652998.png" tvg-id="newenglandsportsnetworkplus.us",NESN
+http://tvmate.icu:8080/live/g5AB11/525447/46726.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s87925_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="NEWSMX.us (m3u4u)",NEWSMAX TV
+http://tvmate.icu:8080/live/g5AB11/525447/18939.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s91096_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="NEWSNTN.us (m3u4u)",NEWSNATION
+http://tvmate.icu:8080/live/g5AB11/525447/161450.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411883.png" tvg-id="nickjr.us",NICK JR
+http://tvmate.icu:8080/live/g5AB11/525447/46710.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="",NTD NEWS.
+http://tvmate.icu:8080/live/g5AB11/525447/53527.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="OneAmericaNewsNetwork.us (src01)",ONE AMERICA NEWS
+http://tvmate.icu:8080/live/g5AB11/525447/21752.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411887.png" tvg-id="outdoorchannel.us",OUTDOOR CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/9244.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images-na.ssl-images-amazon.com/images/I/71iXofscZDL.png" tvg-id="outsidetv.us",OUTSIDE TV
+http://tvmate.icu:8080/live/g5AB11/525447/20865.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/46845.png" tvg-id="oprahwinfreynetwork.us",OWN
+http://tvmate.icu:8080/live/g5AB11/525447/46698.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s21484_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="oxygen.us",OXYGEN (A)
+http://tvmate.icu:8080/live/g5AB11/525447/46695.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s21484_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="oxygen.us",OXYGEN (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/9245.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411894.png" tvg-id="paramountnetwork.us",PARAMOUNT NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/16201.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411894.png" tvg-id="paramountnetwork.us",PARAMOUNT NETWORK (2)
+http://tvmate.icu:8080/live/g5AB11/525447/46694.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411894.png" tvg-id="paramountnetwork.us",PARAMOUNT TV
+http://tvmate.icu:8080/live/g5AB11/525447/10464.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s70113_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="pixltv.us",PIXL (S)
+http://tvmate.icu:8080/live/g5AB11/525447/21648.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="",POKER GO
+http://tvmate.icu:8080/live/g5AB11/525447/140814.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16715_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="POPSD.us (m3u4u)",POP
+http://tvmate.icu:8080/live/g5AB11/525447/20976.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411902.png" tvg-id="pursuitchannel.us",PURSUIT UP
+http://tvmate.icu:8080/live/g5AB11/525447/22888.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG0037H0L3.png_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="qvc.us",QVC
+http://tvmate.icu:8080/live/g5AB11/525447/117707.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s116186_light_360w_270h.png?v=3407281be3ae95939749" tvg-id="RAMVTV.us (m3u4u)",REAL AMERICA'S VOICE (STV)
+http://tvmate.icu:8080/live/g5AB11/525447/160581.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b1/Reelz_Channel_Logo.png" tvg-id="reelzchannel.us",REELZ
+http://tvmate.icu:8080/live/g5AB11/525447/10526.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s83097_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="RVLT.us (m3u4u)",REVOLT
+http://tvmate.icu:8080/live/g5AB11/525447/39276.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG002VE0LF.png_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="rfdtv.us",RFD-TV
+http://tvmate.icu:8080/live/g5AB11/525447/17868.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411927.png" tvg-id="smithsonianchannel.us",SMITHSONIAN CHANNEL (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/31150.ts
+#EXTINF:-1 group-title="USA" tvg-logo="http://dtil.tmsimg.com/assets/s77744_ll_h15_ac.png?w=360&h=270" tvg-id="Space.City.Home.Network.HD.us2.us (src05)",SPACE CITY HOME NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/213668.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/54049.png" tvg-id="sportsmanchannel.us",SPORTSMAN CHANNEL (A)
+http://tvmate.icu:8080/live/g5AB11/525447/79913.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s109454_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="starttv.us",START TV
+http://tvmate.icu:8080/live/g5AB11/525447/137680.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/52838.png" tvg-id="sundancetv.us",SUNDANCE
+http://tvmate.icu:8080/live/g5AB11/525447/46712.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11097_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="syfy.us",SYFY (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/46685.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/23511796.png" tvg-id="trinitybroadcastingnetwork.us",TBN
+http://tvmate.icu:8080/live/g5AB11/525447/21895.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11867_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="tbs.us",TBS
+http://tvmate.icu:8080/live/g5AB11/525447/20867.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411744.png" tvg-id="thecowboychannel.us",THE COWBOY CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/122527.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11187_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="WEATH.us (m3u4u)",THE WEATHER CHANNEL
+http://tvmate.icu:8080/live/g5AB11/525447/18926.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11158_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="tlc.us",TLC (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/46691.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11158_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="tlc.us",TLC (EAST) (2)
+http://tvmate.icu:8080/live/g5AB11/525447/47703.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11158_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="tlc.us",TLC EAST
+http://tvmate.icu:8080/live/g5AB11/525447/12734.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11164_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="TNTP.us (m3u4u)",TNT (WEST)
+http://tvmate.icu:8080/live/g5AB11/525447/46688.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11164_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="tnt.us",TNT EAST
+http://tvmate.icu:8080/live/g5AB11/525447/10455.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://assets.simpleviewinc.com/simpleview/image/upload/c_lpad,h_364,q_50,w_520/v1/clients/chattanooga/Travel_Channel_2019_Logo_41ccc6dd-cc39-4ff9-93a7-a75ca7b509f4.png" tvg-id="travel.us",TRAVEL CHANNEL EAST
+http://tvmate.icu:8080/live/g5AB11/525447/9315.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411967.png" tvg-id="truecrimenetwork.us",TRUE CRIME NETWORK (KARE)
+http://tvmate.icu:8080/live/g5AB11/525447/121130.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s10153_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="trutv.us",TRUTV EAST
+http://tvmate.icu:8080/live/g5AB11/525447/10224.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s75176_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="tudnu.us",TUDN
+http://tvmate.icu:8080/live/g5AB11/525447/82241.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411970.png" tvg-id="turnerclassicmovies.us",TURNER CLASSIC MOVIES
+http://tvmate.icu:8080/live/g5AB11/525447/66242.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s16123_gray_360w_270h.png?v=3407281be3ae95939749" tvg-id="TVLAND.us (m3u4u)",TV LAND
+http://tvmate.icu:8080/live/g5AB11/525447/46696.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/7/76/TV_Land_2009.svg/542px-TV_Land_2009.svg.png" tvg-id="tvlandeast.us",TV LAND CLASSIC HD
+http://tvmate.icu:8080/live/g5AB11/525447/9271.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s35513_white_360w_270h.png?v=b413205d8c868193274e" tvg-id="tvone.us",TV ONE
+http://tvmate.icu:8080/live/g5AB11/525447/20868.ts
+#EXTINF:-1 group-title="USA" tvg-logo="http://dtil.tmsimg.com/assets/s29058_ll_h15_ab.png?w=360&h=270" tvg-id="UniMas.us2.us (src05)",UNIMAS
+http://tvmate.icu:8080/live/g5AB11/525447/57969.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://w7.pngwing.com/pngs/618/904/png-transparent-logo-univision-mexico-television-san-antonio-disney-junior-logo-television-text-logo.png" tvg-id="univision.us",UNIVISION (EAST) (SP)
+http://tvmate.icu:8080/live/g5AB11/525447/15336.ts
+#EXTINF:-1 group-title="USA" tvg-logo="" tvg-id="univision23wltv.us",UNIVISION (EAST) (SP) (2)
+http://tvmate.icu:8080/live/g5AB11/525447/46692.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/Upmoji-orange.png" tvg-id="uptv.us",UP TV
+http://tvmate.icu:8080/live/g5AB11/525447/10525.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411980.png" tvg-id="usanetwork.us",USA NETWORK (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/10252.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11218_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="vh1.us",VH1
+http://tvmate.icu:8080/live/g5AB11/525447/7404.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s11218_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="vh1.us",VH1 (EAST)
+http://tvmate.icu:8080/live/g5AB11/525447/46705.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s18822_dark_360w_270h.png?v=3407281be3ae95939749" tvg-id="vice.us",VICELAND
+http://tvmate.icu:8080/live/g5AB11/525447/46697.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/49421.png" tvg-id="victorychannel.us",VICTORY TELEVISION NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/329991.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/46139.png" tvg-id="wapaamerica.us",WAPA AMERICA
+http://tvmate.icu:8080/live/g5AB11/525447/76481.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/25239963.png" tvg-id="wetv.us",WE TV
+http://tvmate.icu:8080/live/g5AB11/525447/9237.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://images.open-epg.com/9411986.png" tvg-id="worldfishingnetwork.us",WORLD FISHING NETWORK (F)
+http://tvmate.icu:8080/live/g5AB11/525447/10477.ts
+#EXTINF:-1 group-title="USA" tvg-logo="https://logos.json.schedulesdirect.org/stationLogos/s125051_white_360w_270h.png?v=3407281be3ae95939749" tvg-id="WPT.us (m3u4u)",WORLD POKER TOUR
+http://tvmate.icu:8080/live/g5AB11/525447/140815.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="KABC.us (m3u4u)",ABC LA (KABC)
+http://tvmate.icu:8080/live/g5AB11/525447/324431.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10003_dark_360w_270h.png" tvg-id="WABC.us (m3u4u)",ABC NY (WABC)
+http://tvmate.icu:8080/live/g5AB11/525447/22990.ts
+#EXTINF:-1 group-title="" tvg-logo="http://dtil.tmsimg.com/assets/s111871_ll_h15_ac.png?w=360&h=270" tvg-id="ACC.Network.us2.us (src05)",ACC NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/9273.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s58321_dark_360w_270h.png" tvg-id="BIG10HD.us (m3u4u)",BIG TEN NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/9828.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28711_dark_360w_270h.png" tvg-id="KCBSDT.us (m3u4u)",CBS LA (KCBS)
+http://tvmate.icu:8080/live/g5AB11/525447/324432.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28711_dark_360w_270h.png" tvg-id="WCBSDT.us (m3u4u)",CBS NY (WCBS)
+http://tvmate.icu:8080/live/g5AB11/525447/46754.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16365_dark_360w_270h.png" tvg-id="CBSSN.us (m3u4u)",CBS SPORTS NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/10454.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_white_360w_270h.png" tvg-id="ESPN.us (m3u4u)",ESPN
+http://tvmate.icu:8080/live/g5AB11/525447/14197.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s10179_white_360w_270h.png" tvg-id="ESPN.us (m3u4u)",ESPN ALTERNATE
+http://tvmate.icu:8080/live/g5AB11/525447/9802.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s12444_dark_360w_270h.png" tvg-id="ESPN2.us (m3u4u)",ESPN 2
+http://tvmate.icu:8080/live/g5AB11/525447/2210.ts
+#EXTINF:-1 group-title="" tvg-logo="https://cdn.tvpassport.com/image/station/240x135/v2/s89714_h15_aa.png" tvg-id="SEC.Network.HD.us2.us (src05)",ESPN SEC NETWORK
+http://tvmate.icu:8080/live/g5AB11/525447/17608.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s45654_light_360w_270h.png" tvg-id="ESPNU.us (m3u4u)",ESPNU
+http://tvmate.icu:8080/live/g5AB11/525447/10255.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s16485_white_360w_270h.png" tvg-id="ESPNEWS.us (m3u4u)",ESPNEWS
+http://tvmate.icu:8080/live/g5AB11/525447/17707.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_white_360w_270h.png" tvg-id="KTTVDT.us (m3u4u)",FOX LA (KTTV)
+http://tvmate.icu:8080/live/g5AB11/525447/324433.ts
+#EXTINF:-1 group-title="" tvg-logo="https://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28719_white_360w_270h.png" tvg-id="WNYWDT.us (m3u4u)",FOX NY (WNYW)
+http://tvmate.icu:8080/live/g5AB11/525447/120750.ts
+#EXTINF:-1 group-title="" tvg-logo="http://dtil.tmsimg.com/assets/s82547_ll_h15_aa.png?w=360&h=270" tvg-id="FS1.Fox.Sports.1.HD.us2.us (src05)",FOX SPORTS 1
+http://tvmate.icu:8080/live/g5AB11/525447/1846.ts
+#EXTINF:-1 group-title="" tvg-logo="http://dtil.tmsimg.com/assets/s59305_ll_h15_aa.png?w=360&h=270" tvg-id="FS2.Fox.Sports.2.HD.us2.us (src05)",FOX SPORTS 2
+http://tvmate.icu:8080/live/g5AB11/525447/1847.ts
+#EXTINF:-1 group-title="" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="KNBCDT.us (m3u4u)",NBC LA (KNBC)
+http://tvmate.icu:8080/live/g5AB11/525447/324434.ts
+#EXTINF:-1 group-title="" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s28717_dark_360w_270h.png" tvg-id="WNBCDT.us (m3u4u)",NBC NY (WNBC)
+http://tvmate.icu:8080/live/g5AB11/525447/46687.ts
